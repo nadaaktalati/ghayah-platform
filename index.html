@@ -1,0 +1,845 @@
+<!doctype html>
+<html lang="ar" dir="rtl" class="">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>منصة غاية التعليمية -  الرئيسية</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+      };
+    </script>
+
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <!-- Google Fonts (Almarai) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./assets/css/style.css" />
+
+    <style>
+      body {
+        font-family: "Almarai", sans-serif;
+      }
+      .btn {
+        background-color: #c9a23a;
+        color: white;
+      }
+      .btn:hover {
+        background-color: #b08d2e;
+      }
+    </style>
+  </head>
+
+  <body
+    class="bg-[#F7F7FB] text-[#111E35] dark:bg-[#0B1229] dark:text-white transition-colors duration-500 overflow-x-hidden"
+  >
+    <!-- Navbar -->
+    <nav
+      class="sticky headline top-0 z-50 w-full border-b border-black/5 dark:border-white/10 bg-white/90 dark:bg-[#111E35]/95 backdrop-blur-xl shadow-lg shadow-black/5 transition-colors duration-500"
+    >
+      <div class="max-w-7xl mx-auto px-6 lg:px-12">
+        <div class="h-[86px] flex items-center justify-between w-full gap-4">
+          <!-- Logo -->
+          <a href="#" class="flex items-center gap-3 shrink-0">
+            <img
+              src="./assets/imags/لقطة شاشة 2026-06-25 010411.png"
+              alt="Logo"
+              class="w-12 h-12 object-contain rounded-2xl"
+            />
+            <span
+              class="hidden sm:block text-[#111E35] dark:text-white font-extrabold text-base lg:text-lg"
+            >
+              منصة غاية
+            </span>
+          </a>
+
+          <!-- Desktop Navigation Links -->
+          <div
+            class="hidden lg:flex items-center gap-7 xl:gap-10 text-[#111E35] dark:text-white font-bold"
+          >
+            <a
+              href="./index.html"
+              class="relative inline-block py-3 transition-colors duration-300 hover:text-[#C9A23A] after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-full after:h-[2px] after:bg-[#C9A23A] after:scale-x-0 after:origin-center after:transition-transform after:duration-300 hover:after:scale-x-100"
+              >الرئيسية</a
+            >
+            <a
+              href="./About-Us.html"
+              class="relative inline-block py-3 transition-colors duration-300 hover:text-[#C9A23A] after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-full after:h-[2px] after:bg-[#C9A23A] after:scale-x-0 after:origin-center after:transition-transform after:duration-300 hover:after:scale-x-100"
+              >عن المنصة</a
+            >
+            <a
+              href="./Educational.html"
+              class="relative inline-block py-3 transition-colors duration-300 hover:text-[#C9A23A] after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-full after:h-[2px] after:bg-[#C9A23A] after:scale-x-0 after:origin-center after:transition-transform after:duration-300 hover:after:scale-x-100"
+              >دوراتنا</a
+            >
+            <a
+              href="./Local.opinions.html"
+              class="relative inline-block py-3 transition-colors duration-300 hover:text-[#C9A23A] after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-full after:h-[2px] after:bg-[#C9A23A] after:scale-x-0 after:origin-center after:transition-transform after:duration-300 hover:after:scale-x-100"
+              >آراء الأهالي</a
+            >
+            <a
+              href="./Communication.html"
+              class="relative inline-block py-3 transition-colors duration-300 hover:text-[#C9A23A] after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-full after:h-[2px] after:bg-[#C9A23A] after:scale-x-0 after:origin-center after:transition-transform after:duration-300 hover:after:scale-x-100"
+              >تواصل معنا</a
+            >
+          </div>
+
+          <!-- Desktop Actions (Theme Toggle & Join Btn) -->
+          <div class="hidden lg:flex items-center gap-3">
+            <button
+              id="theme-toggle"
+              type="button"
+              aria-label="تبديل الوضع الليلي والنهاري"
+              class="w-12 h-12 rounded-full bg-[#111E35] dark:bg-[#ffffff] text-white dark:text-[#111E35] shadow-lg flex items-center justify-center transition-all duration-300 hover:scale-110 hover:shadow-xl"
+            >
+              <i id="moon-icon" class="fa-solid fa-moon"></i>
+              <i id="sun-icon" class="fa-solid fa-sun hidden"></i>
+            </button>
+            <a
+              href="#"
+              class="btn px-7 py-3 rounded-full font-extrabold shadow-md shadow-[#C9A23A]/20 transition-all duration-300 hover:scale-105 hover:shadow-xl"
+            >
+              انضم الآن
+            </a>
+          </div>
+
+          <!-- Mobile Actions Buttons -->
+          <div class="lg:hidden flex items-center gap-2">
+            <button
+              id="mobile-theme-toggle"
+              type="button"
+              aria-label="تبديل الوضع الليلي والنهاري"
+              class="w-11 h-11 rounded-full bg-[#111E35] dark:bg-[#FFFFFF] text-white dark:text-[#111E35] shadow-md flex items-center justify-center transition-all duration-300"
+            >
+              <i id="mobile-moon-icon" class="fa-solid fa-moon"></i>
+              <i id="mobile-sun-icon" class="fa-solid fa-sun hidden"></i>
+            </button>
+
+            <button
+              id="menuBtn"
+              type="button"
+              class="w-11 h-11 rounded-xl border border-gray-200 dark:border-white/10 text-[#111E35] dark:text-white text-2xl flex items-center justify-center focus:outline-none"
+            >
+              <i id="menuIcon" class="fa-solid fa-bars"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile Menu Links -->
+      <div
+        id="mobileMenu"
+        class="lg:hidden max-h-0 overflow-hidden bg-white dark:bg-[#111E35] border-t border-gray-100 dark:border-white/10 transition-all duration-500 ease-in-out"
+      >
+        <div class="px-6 py-5 space-y-3">
+          <a
+            href="./index.html"
+            class="mobile-link block px-4 py-3 rounded-xl text-[#111E35] dark:text-white font-bold hover:bg-[#C9A23A]/15 hover:text-[#C9A23A] transition-all duration-300"
+            >الرئيسية</a
+          >
+          <a
+            href="./About-Us.html"
+            class="mobile-link block px-4 py-3 rounded-xl text-[#111E35] dark:text-white font-bold hover:bg-[#C9A23A]/15 hover:text-[#C9A23A] transition-all duration-300"
+            >عن المنصة</a
+          >
+          <a
+            href="./Educational.html"
+            class="mobile-link block px-4 py-3 rounded-xl text-[#111E35] dark:text-white font-bold hover:bg-[#C9A23A]/15 hover:text-[#C9A23A] transition-all duration-300"
+            >دوراتنا</a
+          >
+          <a
+            href="./Local.opinions.html"
+            class="mobile-link block px-4 py-3 rounded-xl text-[#111E35] dark:text-white font-bold hover:bg-[#C9A23A]/15 hover:text-[#C9A23A] transition-all duration-300"
+            >آراء الأهالي</a
+          >
+          <a
+            href="./Communication.html"
+            class="mobile-link block px-4 py-3 rounded-xl text-[#111E35] dark:text-white font-bold hover:bg-[#C9A23A]/15 hover:text-[#C9A23A] transition-all duration-300"
+            >تواصل معنا</a
+          >
+          <a
+            href="#"
+            class="mobile-link block text-center btn px-7 py-3 rounded-full font-extrabold shadow-md transition-all duration-300 hover:scale-[1.02]"
+            >انضم الآن</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Space -->
+    <section
+      class="headline hero relative overflow-hidden min-h-[50vh] py-12 fade-up "
+    >
+      <!-- نقاط زخرفية -->
+      <div
+        class="absolute top-20 sm:top-36 lg:top-11 right-1/4 sm:right-1/3 flex gap-2 sm:gap-3"
+      >
+        <span
+          class="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-[#D6B25E] shadow-[0_0_10px_rgba(214,178,94,0.7)]"
+        ></span>
+        <span
+          class="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-black/30 dark:bg-white/50"
+        ></span>
+        <span
+          class="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-[#D6B25E] shadow-[0_0_10px_rgba(214,178,94,0.7)]"
+        ></span>
+      </div>
+
+      <!-- شبكة خفيفة -->
+      <div
+        class="absolute inset-0 bg-[linear-gradient(rgba(0,0,0,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(0,0,0,0.03)_1px,transparent_1px)] dark:bg-[linear-gradient(rgba(255,255,255,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.03)_1px,transparent_1px)] bg-[size:40px_40px] sm:bg-[size:50px_50px] lg:bg-[size:60px_60px]"
+      ></div>
+
+      <div
+        class="max-w-7xl mx-auto    flex flex-col lg:flex-row items-center "
+      >
+        <div class="hero-info w-full  lg:w-1/2 text-center lg:text-right">
+          <h1
+            class="inline-flex items-center  ms-9 justify-center px-5 cursor-pointer py-2 text-xs sm:text-sm md:text-base font-bold text-[#1D2F57] dark:text-white bg-white/5 dark:bg-white/10 border border-white/10 dark:border-white/20 backdrop-blur-xl rounded-full shadow-[0_8px_32px_rgba(0,0,0,0.25)] hover:bg-white/10 hover:border-white/20"
+          >
+            منصة تعليمية متكاملة
+          </h1>
+
+          <div class="mt-4 ms-9">
+            <h6
+              class="text-[23px] sm:text-[35px] md:text-[40px] lg:text-[52px] font-bold leading-[46px] sm:leading-[56px] md:leading-[68px]"
+            >
+              حين يجتمع
+              <span class="text-[#C4A136]">نور القرآن </span>
+              وفصاحة العربية
+              <br />
+              <span class="text-[#C4A136]"> تبدأ الرِّحلة </span>
+              التي تصنع إنسانًا مختلفًا
+            </h6>
+          </div>
+          <p
+            class="headline text-sm ms-9  sm:text-lg md:text-xl font-bold leading-loose text-[#141E35] dark:text-gray-300 mt-4"
+          >
+            في منصة غاية نصنع رحلةً تجمع بين نور القرآن، وجمال اللغة العربية،
+            وأساليب التعليم الحديثة؛ لنبني طالبًا واثقًا محبًّا للعلم والقيم.
+          </p>
+
+          <div
+            class="flex flex-wrap justify-center ms-9 lg:justify-start gap-4 mt-6"
+          >
+            <!-- زر البرامج -->
+            <a
+              href="#"
+              class="group relative inline-flex items-center gap-2 overflow-hidden rounded-full bg-[#C9A23A] px-6 py-2.5 text-xs sm:text-sm font-bold text-[#111E35] shadow-md transition-all duration-100 ease-out hover:-translate-y-1 hover:shadow-[0_10px_25px_rgba(201,162,58,0.35)]"
+            >
+              <span
+                class="absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/30 to-transparent transition-transform duration-700 group-hover:translate-x-full"
+              ></span>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="relative h-4 w-4 transition-transform duration-300 group-hover:-translate-x-1"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M7 16l-4-4m0 0l4-4m-4 4h18"
+                />
+              </svg>
+              <span class="relative z-10">تعرّف على برامجنا</span>
+            </a>
+
+            <!-- زر التواصل -->
+            <a
+              href="#"
+              class="group relative inline-flex items-center gap-2 overflow-hidden rounded-full border border-[#1A2637] bg-[#111E35] px-6 py-2.5 text-xs sm:text-sm font-bold text-white transition-all duration-300 ease-out hover:-translate-y-1 hover:bg-[#C9A23A] hover:text-[#111E35] hover:border-[#C9A23A] hover:shadow-[0_10px_25px_rgba(201,162,58,0.25)]"
+            >
+              <span
+                class="absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/20 to-transparent transition-transform duration-700 group-hover:translate-x-full"
+              ></span>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="relative h-4 w-4 transition-transform duration-300 group-hover:rotate-12"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-4 4v-4z"
+                />
+              </svg>
+              <span class="relative z-10">تواصل معنا</span>
+            </a>
+          </div>
+        </div>
+
+        <div
+          class="hero-img flex justify-center lg:justify-end w-full lg:w-1/2 mt-8 lg:mt-0"
+        >
+          <img
+            class="w-full max-w-[480px] border-2 border-white/20 rounded-3xl shadow-2xl object-cover hidden lg:block"
+            src="./assets/imags/img hero.jpg"
+            alt="Hero Image"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Start features section -->
+    <section class="py-12 px-6 lg:px-12 max-w-7xl mx-auto fade-up">
+      <div class="text-center">
+        <h2 class="cursor-pointer font-bold text-3xl sm:text-4xl mt-5">
+          ما الذي يميِّز <span class="text-[#D6B25E]">رحلتنا التعليمية </span> ؟
+        </h2>
+        <p
+          class="cursor-pointer text-base mt-4 max-w-2xl mx-auto font-light leading-relaxed"
+        >
+          في منصة غاية لا نقدّم دروسًا تقليدية فقط، بل نصنع بيئة تعليمية تجمع
+          بين نور القرآن، وجمال اللغة العربية، وأساليب التعليم الحديثة.
+        </p>
+      </div>
+
+      <div
+        class="boxs grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 py-10 gap-6"
+      >
+        <div
+          class="box hover:-translate-y-2 transition-all duration-500 rounded-3xl cursor-pointer bg-white dark:bg-white/5 border border-black/5 dark:border-white/10 p-6 shadow-sm"
+        >
+          <div class="text-center py-4 text-4xl text-[#D6B25E]">
+            <i class="fa-solid fa-book-quran"></i>
+          </div>
+          <h3 class="text-center font-bold text-lg mb-2">تعليم تفاعلي ممتع</h3>
+          <p
+            class="text-xs mx-auto text-center leading-relaxed text-gray-600 dark:text-gray-300"
+          >
+            نقدّم الحصص بأساليب مشوقة تناسب الأطفال واليافعين، لتصبح رحلة
+            التعلّم أكثر حبًا ومتعة.
+          </p>
+        </div>
+
+        <div
+          class="box hover:-translate-y-2 transition-all duration-500 rounded-3xl cursor-pointer bg-white dark:bg-white/5 border border-black/5 dark:border-white/10 p-6 shadow-sm"
+        >
+          <div class="text-center py-4 text-4xl text-[#D6B25E]">
+            <i class="fa-solid fa-person-chalkboard"></i>
+          </div>
+          <h3 class="text-center font-bold text-lg mb-2">معلمات متخصصات</h3>
+          <p
+            class="text-xs mx-auto text-center leading-relaxed text-gray-600 dark:text-gray-300"
+          >
+            فريق تعليمي مؤهل يمتلك الخبرة في تعليم القرآن الكريم واللغة العربية
+            بأسلوب تربوي مميز.
+          </p>
+        </div>
+
+        <div
+          class="box hover:-translate-y-2 transition-all duration-500 rounded-3xl cursor-pointer bg-white dark:bg-white/5 border border-black/5 dark:border-white/10 p-6 shadow-sm"
+        >
+          <div class="text-center py-4 text-4xl text-[#D6B25E]">
+            <i class="fa-solid fa-graduation-cap"></i>
+          </div>
+          <h3 class="text-center font-bold text-lg mb-2">
+            متابعة فردية لكل طالب
+          </h3>
+          <p
+            class="text-xs mx-auto text-center leading-relaxed text-gray-600 dark:text-gray-300"
+          >
+            نؤمن أن لكل طالب قدراته الخاصة، لذلك نتابع تقدّمه خطوة بخطوة لتحقيق
+            أفضل النتائج.
+          </p>
+        </div>
+
+        <div
+          class="box hover:-translate-y-2 transition-all duration-500 rounded-3xl cursor-pointer bg-white dark:bg-white/5 border border-black/5 dark:border-white/10 p-6 shadow-sm"
+        >
+          <div class="text-center py-4 text-4xl text-[#D6B25E]">
+            <i class="fa-solid fa-lightbulb"></i>
+          </div>
+          <h3 class="text-center font-bold text-lg mb-2">
+            تعليم يرتقي بالفكر والقيم
+          </h3>
+          <p
+            class="text-xs mx-auto text-center leading-relaxed text-gray-600 dark:text-gray-300"
+          >
+            هدفنا لا يقتصر على التعليم فقط، بل نسعى لغرس الأخلاق وتعزيز الثقة
+            وتنمية شخصية متوازنة.
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- end features section -->
+
+    <!-- Start categories section -->
+    <section class="py-12 px-6 lg:px-12 max-w-7xl mx-auto fade-up">
+      <div class="text-center">
+        <h1
+          class="inline-flex items-center justify-center px-5 cursor-pointer py-2 text-xs sm:text-sm md:text-base font-bold text-[#1D2F57] dark:text-white bg-white/5 dark:bg-white/10 border border-white/10 dark:border-white/20 backdrop-blur-xl rounded-full shadow-[0_8px_32px_rgba(0,0,0,0.25)] transition-all duration-300 hover:bg-white/10 hover:border-white/20"
+        >
+          مسارات تعليمية متكاملة
+        </h1>
+
+        <h2 class="cursor-pointer font-bold text-3xl sm:text-4xl mt-5">
+          بيئة تعليمية تجمع بين <span class="text-[#D6B25E]">العلم </span> و
+          <span class="text-[#D6B25E]">القيم</span>
+        </h2>
+
+        <p
+          class="cursor-pointer text-base mt-4 max-w-2xl mx-auto font-medium leading-relaxed"
+        >
+          في منصة غاية لا نقدّم دروسًا تقليدية فقط، بل نصنع بيئة تعليمية تجمع
+          بين نور القرآن، وجمال اللغة العربية، وأساليب التعليم الحديثة.
+        </p>
+      </div>
+
+      <!-- category kuran -->
+      <div class="grid lg:grid-cols-4 md:grid-cols-2 grid-cols-1 gap-6 mt-10">
+        <div class="p-2">
+          <div
+            class="box p-4 hover:-translate-y-2 transition-all duration-500 cursor-pointer bg-white/10 backdrop-blur-xl border border-white/20 rounded-3xl h-full flex flex-col justify-between"
+          >
+            <div>
+              <img
+                class="w-20 rounded-2xl mx-auto mb-4 object-contain"
+                src="./assets/imags/dark القران الكريم.png"
+                alt=""
+              />
+              <h3 class="font-extrabold text-center mb-2">
+                ✨ برامج قرآنية متكاملة :
+              </h3>
+              <p
+                class="text-center font-bold text-sm text-gray-600 dark:text-gray-300"
+              >
+                حلقات متقنة في التلاوة والحفظ والتجويد بإشراف معلمات متميزات
+              </p>
+            </div>
+            <h6 class="text-center pt-4 text-[#C4A136] font-bold">
+              • حفظ • تلاوة • تجويد
+            </h6>
+          </div>
+        </div>
+
+        <div class="p-2">
+          <div
+            class="box p-4 hover:-translate-y-2 transition-all duration-500 cursor-pointer bg-white/10 backdrop-blur-xl border border-white/20 rounded-3xl h-full flex flex-col justify-between"
+          >
+            <div>
+              <img
+                class="w-20 rounded-2xl mx-auto mb-4 object-contain"
+                src="./assets/imags/اللغة العربية.png"
+                alt=""
+              />
+              <h3 class="font-extrabold text-center mb-2">
+                📚 برامج متكاملة للغة العربية :
+              </h3>
+              <p
+                class="text-center font-bold text-sm text-gray-600 dark:text-gray-300"
+              >
+                رحلة ممتعة لإتقان القراءة والكتابة وتنمية الفصاحة والثقة
+              </p>
+            </div>
+            <h6 class="text-center pt-4 text-[#C4A136] font-bold">
+              • تعبير • كتابة • قراءة
+            </h6>
+          </div>
+        </div>
+
+        <div class="p-2">
+          <div
+            class="box p-4 hover:-translate-y-2 transition-all duration-500 cursor-pointer bg-white/10 backdrop-blur-xl border border-white/20 rounded-3xl h-full flex flex-col justify-between"
+          >
+            <div>
+              <img
+                class="w-20 rounded-2xl mx-auto mb-4 object-contain"
+                src="./assets/imags/الخلفاء الراشدين.png"
+                alt=""
+              />
+              <h3 class="font-extrabold text-center mb-2">
+                📖 قصص من سيرة العظماء :
+              </h3>
+              <p
+                class="text-center font-bold text-sm text-gray-600 dark:text-gray-300"
+              >
+                قصص تربوية ملهمة تعرّف الأبناء بعظماء الأمة الإسلامية
+              </p>
+            </div>
+            <h6 class="text-center pt-4 text-[#C4A136] font-bold">
+              • مواقف • أخلاق • اقتداء
+            </h6>
+          </div>
+        </div>
+
+        <div class="p-2">
+          <div
+            class="box p-4 hover:-translate-y-2 transition-all duration-500 cursor-pointer bg-white/10 backdrop-blur-xl border border-white/20 rounded-3xl h-full flex flex-col justify-between"
+          >
+            <div>
+              <img
+                class="w-20 rounded-2xl mx-auto mb-4 object-contain"
+                src="./assets/imags/امهات المؤمنين.png"
+                alt=""
+              />
+              <h3 class="font-extrabold text-center mb-2">
+                📖 في رحابِ أمهاتِ المؤمنين :
+              </h3>
+              <p
+                class="text-center font-bold text-sm text-gray-600 dark:text-gray-300"
+              >
+                سيرة عطرة وقيم عظيمة تُزرع في نفوس أبنائنا بمحبة
+              </p>
+            </div>
+            <h6 class="text-center pt-4 text-[#C4A136] font-bold">
+              • حياء • قدوات • أخلاق
+            </h6>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- end categories section -->
+
+    <!-- About us section -->
+    <section class="max-w-7xl mx-auto px-6 lg:px-12 py-16 ">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <!-- النص -->
+        <div class="order-2 lg:order-1 text-right fade-up">
+          <h2
+            class="text-3xl font-bold text-[#0B1B3A] dark:text-white mb-6 transition duration-300 hover:text-[#2563EB]"
+          >
+            من نحن
+          </h2>
+
+          <p
+            class="text-gray-600 dark:text-gray-300 font-bold leading-loose text-lg mb-6 transition duration-300"
+          >
+            نحن مؤسسة تعليمية مرخّصة، متخصصة في تعليم اللغة العربية والقرآن
+            الكريم بأساليب عصرية وتفاعلية تناسب جميع الأعمار.
+          </p>
+
+          <p
+            class="text-gray-600 dark:text-gray-300 font-bold leading-loose transition duration-300"
+          >
+            نسعى إلى تقديم تجربة تعليمية مميزة تجمع بين الإتقان والمتعة، مع
+            التركيز على بناء مهارات قوية، وتأهيل كوادر تعليمية قادرة على صناعة
+            أثر حقيقي في المجتمع.
+          </p>
+        </div>
+
+        <!-- الصورة -->
+        <div class="order-1 lg:order-2 fade-up delay-1">
+          <div
+            class="relative rounded-3xl overflow-hidden shadow-xl transition duration-500 hover:scale-[1.03] hover:shadow-2xl"
+          >
+            <img
+              src="./assets/imags/من ننحن.jpg"
+              alt="من نحن"
+              class="w-full h-[450px] object-cover transition duration-700 hover:scale-110 hidden lg:block"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"
+            ></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- end about us section -->
+
+    <!-- start faq section -->
+    <section class="py-12 px-6 lg:px-12 max-w-7xl mx-auto fade-up">
+      <div class="text-center">
+        <h1
+          class="inline-flex items-center justify-center px-5 cursor-pointer py-2 text-xs sm:text-sm md:text-base font-bold text-[#1D2F57] dark:text-white bg-white/5 dark:bg-white/10 border border-white/10 dark:border-white/20 backdrop-blur-xl rounded-full shadow-[0_8px_32px_rgba(0,0,0,0.25)] transition-all duration-300 hover:bg-white/10 hover:border-white/20"
+        >
+          الأسئلة الشائعة
+        </h1>
+        <h2 class="cursor-pointer font-bold text-3xl mt-5">
+          كل ما تريد معرفته عن
+          <span class="text-[#D6B25E]"> منصة غاية</span>
+        </h2>
+        <p class="cursor-pointer text-base mt-4 max-w-2xl mx-auto font-medium">
+          جمعنا لكم أبرز الأسئلة التي يطرحها أولياء الأمور والطلاب حول برامجنا
+          التعليمية.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-10 items-center mt-10">
+        <!-- الصورة -->
+        <div class="order-1 lg:order-2 flex justify-center">
+          <img
+            class="max-w-full img-faq"
+            src="./assets/imags/145df7ad-8a98-4d54-b2fe-816930fb3765-removebg-preview.png"
+            alt="FAQ"
+          />
+        </div>
+
+        <!-- الأسئلة -->
+        <div class="order-2 lg:order-1 faq-list space-y-4">
+          <details
+            class="faq-item p-4 bg-white/10 backdrop-blur-xl border border-white/20 rounded-2xl cursor-pointer"
+            open
+          >
+            <summary class="font-bold text-lg">
+              ما الفئة العمرية المناسبة للالتحاق ببرامج المنصة؟
+            </summary>
+            <p class="mt-2 text-gray-600 dark:text-gray-300">
+              نقدم برامج تعليمية تناسب الأطفال واليافعين بمختلف أعمارهم
+              ومستوياتهم مع مراعاة الفروق الفردية لكل طالب.
+            </p>
+          </details>
+
+          <details
+            class="faq-item p-4 bg-white/10 backdrop-blur-xl border border-white/20 rounded-2xl cursor-pointer"
+          >
+            <summary class="font-bold text-lg">
+              هل يمكن التسجيل من خارج تركيا؟
+            </summary>
+            <p class="mt-2 text-gray-600 dark:text-gray-300">
+              نعم، برامجنا تُقدَّم عن بُعد، ويمكن للطلاب من مختلف دول العالم
+              الانضمام والاستفادة من خدماتنا التعليمية.
+            </p>
+          </details>
+
+          <details
+            class="faq-item p-4 bg-white/10 backdrop-blur-xl border border-white/20 rounded-2xl cursor-pointer"
+          >
+            <summary class="font-bold text-lg">
+              ما البرامج التي تقدمها المنصة؟
+            </summary>
+            <p class="mt-2 text-gray-600 dark:text-gray-300">
+              نقدم برامج القرآن الكريم، واللغة العربية، والقصص التربوية، وبرامج
+              القيم والسلوك الهادفة.
+            </p>
+          </details>
+
+          <details
+            class="faq-item p-4 bg-white/10 backdrop-blur-xl border border-white/20 rounded-2xl cursor-pointer"
+          >
+            <summary class="font-bold text-lg">
+              هل الدروس فردية أم جماعية؟
+            </summary>
+            <p class="mt-2 text-gray-600 dark:text-gray-300">
+              نوفر حصصًا فردية وجماعية بحسب البرنامج وااحتياج الطالب.
+            </p>
+          </details>
+
+          <details
+            class="faq-item p-4 bg-white/10 backdrop-blur-xl border border-white/20 rounded-2xl cursor-pointer"
+          >
+            <summary class="font-bold text-lg">كيف يمكنني التسجيل؟</summary>
+            <p class="mt-2 text-gray-600 dark:text-gray-300">
+              يمكن التسجيل بسهولة عبر نموذج التسجيل في الموقع أو من خلال التواصل
+              معنا مباشرة.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+    <!-- end faq section -->
+
+    <!-- الإحصائيات -->
+    <section class="py-12 bg-white dark:bg-[#020B2D] overflow-hidden">
+      <div class="max-w-7xl mx-auto px-6 lg:px-12">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+          <div
+            class="p-6 rounded-2xl bg-gray-50 dark:bg-[#0B1B3A] card fade-up delay-1 shadow-sm"
+          >
+            <h3 class="text-3xl font-bold text-[#C4A136]">2018</h3>
+            <p class="text-gray-600 font-bold dark:text-gray-300 mt-2">
+              انطلقنا
+            </p>
+          </div>
+          <div
+            class="p-6 rounded-2xl bg-gray-50 dark:bg-[#0B1B3A] card fade-up delay-2 shadow-sm"
+          >
+            <h3 class="text-3xl font-bold text-[#C4A136]">7342+</h3>
+            <p class="text-gray-600 dark:text-gray-300 mt-2 font-bold">
+              مستفيد
+            </p>
+          </div>
+          <div
+            class="p-6 rounded-2xl bg-gray-50 dark:bg-[#0B1B3A] card fade-up delay-3 shadow-sm"
+          >
+            <h3 class="text-3xl font-bold text-[#C4A136]">143+</h3>
+            <p class="text-gray-600 dark:text-gray-300 mt-2 font-bold">معلم</p>
+          </div>
+          <div
+            class="p-6 rounded-2xl bg-gray-50 dark:bg-[#0B1B3A] card fade-up delay-3 shadow-sm"
+          >
+            <h3 class="text-3xl font-bold text-[#C4A136]">27</h3>
+            <p class="text-gray-600 dark:text-gray-300 mt-2 font-bold">دولة</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- footer -->
+    <footer
+      class="bg-gray-100 dark:bg-[#020B2D] text-gray-800 dark:text-white pt-16 pb-8 transition-colors duration-300"
+    >
+      <div class="max-w-7xl mx-auto px-6 lg:px-12 grid md:grid-cols-4 gap-10">
+        <!-- عن الموقع -->
+        <div>
+          <h3 class="text-xl font-bold mb-4">من نحن</h3>
+          <p class="text-gray-600 dark:text-gray-300 leading-loose text-sm">
+            منصة تعليمية مرخّصة متخصصة في تعليم اللغة العربية والقرآن الكريم
+            بأساليب عصرية وتفاعلية تناسب جميع الأعمار.
+          </p>
+        </div>
+
+        <!-- روابط -->
+        <div>
+          <h3 class="text-xl font-bold mb-4">روابط</h3>
+          <ul class="space-y-3 text-gray-600 dark:text-gray-300 text-sm">
+            <li class="hover:text-[#c4a136] transition cursor-pointer">
+              الرئيسية
+            </li>
+            <li class="hover:text-[#c4a136] transition cursor-pointer">
+              من نحن
+            </li>
+            <li class="hover:text-[#c4a136] transition cursor-pointer">
+              الدورات
+            </li>
+            <li class="hover:text-[#c4a136] transition cursor-pointer">
+              تواصل معنا
+            </li>
+          </ul>
+        </div>
+
+        <!-- تواصل -->
+        <div>
+          <h3 class="text-xl font-bold mb-4">تواصل معنا</h3>
+          <ul class="space-y-3 text-gray-600 dark:text-gray-300 text-sm">
+            <li>📞 +90 000 000 00</li>
+            <li>📧 info@example.com</li>
+            <li>📍 Istanbul, Turkey</li>
+          </ul>
+        </div>
+
+        <!-- شعار / وصف -->
+        <div>
+          <h3 class="text-xl font-bold mb-4">منصتنا</h3>
+          <p class="text-gray-600 dark:text-gray-300 leading-loose text-sm">
+            هدفنا إلى بناء جيل متقن للغة العربية والقرآن الكريم، مع تجربة
+            تعليمية حديثة وممتعة.
+          </p>
+        </div>
+      </div>
+
+      <!-- خط فاصل -->
+      <div
+        class="border-t border-gray-300 dark:border-white/10 max-w-7xl mx-auto px-6 lg:px-12 mt-10 pt-6 text-center text-gray-500 dark:text-gray-400 text-sm"
+      >
+        © 2026 جميع الحقوق محفوظة | منصتنا التعليمية
+      </div>
+    </footer>
+
+    <!-- استدعاء مكتبة ScrollReveal لتأثيرات التمرير -->
+    <script src="https://unpkg.com/scrollreveal@4.0.0/dist/scrollreveal.min.js"></script>
+
+    <!-- كود الـ JavaScript مدمج ومفعل بالكامل -->
+    <script>
+      // 1. تفعيل تأثيرات التمرير (Scroll Animations) بـ ScrollReveal
+      document.addEventListener("DOMContentLoaded", function () {
+        const sr = ScrollReveal({
+          origin: "bottom",
+          distance: "60px",
+          duration: 1000,
+          delay: 200,
+          reset: false,
+        });
+
+        sr.reveal(".hero-info, .hero-img", { interval: 150 });
+        sr.reveal(".fade-up", { distance: "40px", duration: 1200 });
+        sr.reveal(".box, .card", { interval: 100, scale: 0.95 });
+        sr.reveal(".faq-item", { interval: 100, origin: "right" });
+        sr.reveal("footer > div", { interval: 100 });
+      });
+
+      // 2. كود تشغيل القائمة المتنقلة (Mobile Menu Open/Close)
+      const menuBtn = document.getElementById("menuBtn");
+      const mobileMenu = document.getElementById("mobileMenu");
+      const menuIcon = document.getElementById("menuIcon");
+
+      if (menuBtn && mobileMenu) {
+        menuBtn.addEventListener("click", () => {
+          if (
+            mobileMenu.style.maxHeight === "0px" ||
+            mobileMenu.style.maxHeight === ""
+          ) {
+            mobileMenu.style.maxHeight = mobileMenu.scrollHeight + "px";
+            menuIcon.classList.replace("fa-bars", "fa-xmark");
+          } else {
+            mobileMenu.style.maxHeight = "0px";
+            menuIcon.classList.replace("fa-xmark", "fa-bars");
+          }
+        });
+      }
+
+      // 3. كود تبديل الوضع الليلي والنهاري (Dark/Light Mode)
+      const themeToggle = document.getElementById("theme-toggle");
+      const mobileThemeToggle = document.getElementById("mobile-theme-toggle");
+      const htmlElement = document.documentElement;
+
+      function toggleTheme() {
+        if (htmlElement.classList.contains("dark")) {
+          htmlElement.classList.remove("dark");
+          localStorage.setItem("theme", "light");
+          updateThemeIcons(false);
+        } else {
+          htmlElement.classList.add("dark");
+          localStorage.setItem("theme", "dark");
+          updateThemeIcons(true);
+        }
+      }
+
+      function updateThemeIcons(isDark) {
+        const moon = document.getElementById("moon-icon");
+        const sun = document.getElementById("sun-icon");
+        const mMoon = document.getElementById("mobile-moon-icon");
+        const mSun = document.getElementById("mobile-sun-icon");
+
+        if (isDark) {
+          if (moon) moon.classList.add("hidden");
+          if (sun) sun.classList.remove("hidden");
+          if (mMoon) mMoon.classList.add("hidden");
+          if (mSun) mSun.classList.remove("hidden");
+        } else {
+          if (moon) moon.classList.remove("hidden");
+          if (sun) sun.classList.add("hidden");
+          if (mMoon) mMoon.classList.remove("hidden");
+          if (mSun) mSun.classList.add("hidden");
+        }
+      }
+
+      if (
+        localStorage.getItem("theme") === "dark" ||
+        (!("theme" in localStorage) &&
+          window.matchMedia("(prefers-color-scheme: dark)").matches)
+      ) {
+        htmlElement.classList.add("dark");
+        updateThemeIcons(true);
+      } else {
+        htmlElement.classList.remove("dark");
+        updateThemeIcons(false);
+      }
+
+      if (themeToggle) themeToggle.addEventListener("click", toggleTheme);
+      if (mobileThemeToggle)
+        mobileThemeToggle.addEventListener("click", toggleTheme);
+    </script>
+
+    <!-- ملف الـ JS الخارجي -->
+    <script src="./assets/js/script.js"></script>
+  </body>
+</html>

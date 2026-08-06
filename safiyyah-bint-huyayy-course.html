@@ -1,0 +1,1141 @@
+<!doctype html>
+<html lang="ar" dir="rtl" class="">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>منصة غاية التعليمية - دورة صفية بنت حيي</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+      };
+    </script>
+
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <!-- Google Fonts (Almarai) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./assets/css/style.css" />
+
+    <style>
+      body {
+        font-family: "Almarai", sans-serif;
+      }
+      .btn {
+        background-color: #c9a23a;
+        color: white;
+      }
+      .btn:hover {
+        background-color: #b08d2e;
+      }
+    </style>
+  </head>
+
+  <body
+    class="bg-[#F7F7FB] text-[#111E35] dark:bg-[#0B1229] dark:text-white transition-colors duration-500 overflow-x-hidden"
+  >
+    <!-- Navbar -->
+    <nav
+      class="sticky headline top-0 z-50 w-full border-b border-black/5 dark:border-white/10 bg-white/90 dark:bg-[#111E35]/95 backdrop-blur-xl shadow-lg shadow-black/5 transition-colors duration-500"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-8 lg:px-8">
+        <div class="h-[86px] flex items-center justify-between w-full gap-4">
+          <!-- Logo -->
+          <a href="#" class="flex items-center gap-3 shrink-0">
+            <img
+              src="./assets/imags/لقطة شاشة 2026-06-25 010411.png"
+              alt="Logo"
+              class="w-12 h-12 object-contain rounded-2xl"
+            />
+            <span
+              class="hidden sm:block text-[#111E35] dark:text-white font-extrabold text-base lg:text-lg"
+            >
+              منصة غاية
+            </span>
+          </a>
+
+          <!-- Desktop Navigation Links -->
+          <div
+            class="hidden lg:flex items-center gap-7 xl:gap-10 text-[#111E35] dark:text-white font-bold"
+          >
+            <a
+              href="./index.html"
+              class="relative inline-block py-3 transition-colors duration-300 hover:text-[#C9A23A] after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-full after:h-[2px] after:bg-[#C9A23A] after:scale-x-0 after:origin-center after:transition-transform after:duration-300 hover:after:scale-x-100"
+              >الرئيسية</a
+            >
+            <a
+              href="./About-Us.html"
+              class="relative inline-block py-3 transition-colors duration-300 hover:text-[#C9A23A] after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-full after:h-[2px] after:bg-[#C9A23A] after:scale-x-0 after:origin-center after:transition-transform after:duration-300 hover:after:scale-x-100"
+              >عن المنصة</a
+            >
+            <a
+              href="./Educational.html"
+              class="relative inline-block py-3 transition-colors duration-300 hover:text-[#C9A23A] after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-full after:h-[2px] after:bg-[#C9A23A] after:scale-x-0 after:origin-center after:transition-transform after:duration-300 hover:after:scale-x-100"
+              >دوراتنا</a
+            >
+            <a
+              href="./Local.opinions.html"
+              class="relative inline-block py-3 transition-colors duration-300 hover:text-[#C9A23A] after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-full after:h-[2px] after:bg-[#C9A23A] after:scale-x-0 after:origin-center after:transition-transform after:duration-300 hover:after:scale-x-100"
+              >آراء الأهالي</a
+            >
+            <a
+              href="./Communication.html"
+              class="relative inline-block py-3 transition-colors duration-300 hover:text-[#C9A23A] after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-full after:h-[2px] after:bg-[#C9A23A] after:scale-x-0 after:origin-center after:transition-transform after:duration-300 hover:after:scale-x-100"
+              >تواصل معنا</a
+            >
+          </div>
+
+          <!-- Desktop Actions (Theme Toggle & Join Btn) -->
+          <div class="hidden lg:flex items-center gap-3">
+            <button
+              id="theme-toggle"
+              type="button"
+              aria-label="تبديل الوضع الليلي والنهاري"
+              class="w-12 h-12 rounded-full bg-[#111E35] dark:bg-[#ffffff] text-white dark:text-[#111E35] shadow-lg flex items-center justify-center transition-all duration-300 hover:scale-110 hover:shadow-xl"
+            >
+              <i id="moon-icon" class="fa-solid fa-moon"></i>
+              <i id="sun-icon" class="fa-solid fa-sun hidden"></i>
+            </button>
+            <a
+              href="#"
+              class="btn px-7 py-3 rounded-full font-extrabold shadow-md shadow-[#C9A23A]/20 transition-all duration-300 hover:scale-105 hover:shadow-xl"
+            >
+              انضم الآن
+            </a>
+          </div>
+
+          <!-- Mobile Actions Buttons -->
+          <div class="lg:hidden flex items-center gap-2">
+            <button
+              id="mobile-theme-toggle"
+              type="button"
+              aria-label="تبديل الوضع الليلي والنهاري"
+              class="w-11 h-11 rounded-full bg-[#111E35] dark:bg-[#FFFFFF] text-white dark:text-[#111E35] shadow-md flex items-center justify-center transition-all duration-300"
+            >
+              <i id="mobile-moon-icon" class="fa-solid fa-moon"></i>
+              <i id="mobile-sun-icon" class="fa-solid fa-sun hidden"></i>
+            </button>
+
+            <button
+              id="menuBtn"
+              type="button"
+              class="w-11 h-11 rounded-xl border border-gray-200 dark:border-white/10 text-[#111E35] dark:text-white text-2xl flex items-center justify-center focus:outline-none"
+            >
+              <i id="menuIcon" class="fa-solid fa-bars"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile Menu Links -->
+      <div
+        id="mobileMenu"
+        class="lg:hidden max-h-0 overflow-hidden bg-white dark:bg-[#111E35] border-t border-gray-100 dark:border-white/10 transition-all duration-500 ease-in-out"
+      >
+        <div class="px-5 py-5 space-y-3">
+          <a
+            href="./index.html"
+            class="mobile-link block px-4 py-3 rounded-xl text-[#111E35] dark:text-white font-bold hover:bg-[#C9A23A]/15 hover:text-[#C9A23A] transition-all duration-300"
+            >الرئيسية</a
+          >
+          <a
+            href="./About-Us.html"
+            class="mobile-link block px-4 py-3 rounded-xl text-[#111E35] dark:text-white font-bold hover:bg-[#C9A23A]/15 hover:text-[#C9A23A] transition-all duration-300"
+            >عن المنصة</a
+          >
+          <a
+            href="./Educational.html"
+            class="mobile-link block px-4 py-3 rounded-xl text-[#111E35] dark:text-white font-bold hover:bg-[#C9A23A]/15 hover:text-[#C9A23A] transition-all duration-300"
+            >دوراتنا</a
+          >
+          <a
+            href="./Local.opinions.html"
+            class="mobile-link block px-4 py-3 rounded-xl text-[#111E35] dark:text-white font-bold hover:bg-[#C9A23A]/15 hover:text-[#C9A23A] transition-all duration-300"
+            >آراء الأهالي</a
+          >
+          <a
+            href="./Communication.html"
+            class="mobile-link block px-4 py-3 rounded-xl text-[#111E35] dark:text-white font-bold hover:bg-[#C9A23A]/15 hover:text-[#C9A23A] transition-all duration-300"
+            >تواصل معنا</a
+          >
+          <a
+            href="#"
+            class="mobile-link block text-center btn px-7 py-3 rounded-full font-extrabold shadow-md transition-all duration-300 hover:scale-[1.02]"
+            >انضم الآن</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <main class="max-w-6xl mx-auto px-4 py-8 md:py-12 space-y-16">
+      <!-- HERO SECTION -->
+      <section class="grid lg:grid-cols-12 gap-10 items-start">
+        <!-- تفاصيل الدورة (الجهة اليمنى) -->
+        <div class="lg:col-span-7 space-y-6 order-2 lg:order-1">
+          <!-- التقييم والفئة العمرية -->
+          <div class="flex flex-wrap items-center gap-3">
+            <span
+              class="bg-[#c4a136]/10 text-[#c4a136] border border-[#c4a136]/20 text-xs font-bold px-3.5 py-1.5 rounded-full flex items-center gap-1.5"
+            >
+              <i class="fas fa-child text-xs"></i> للأطفال من 8 إلى 15 سنة
+            </span>
+            <div class="flex items-center gap-2 text-xs font-bold">
+              <span class="text-[#c4a136] font-extrabold text-sm">4.99</span>
+              <div class="flex text-[#c4a136] text-xs">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i
+                ><i class="fas fa-star"></i><i class="fas fa-star"></i
+                ><i class="fas fa-star"></i>
+              </div>
+              <span class="text-slate-500 dark:text-slate-400 font-normal"
+                >(430+ تقييم)</span
+              >
+            </div>
+          </div>
+
+          <!-- عنوان الدورة -->
+          <h1
+            class="text-2xl md:text-3xl lg:text-4xl font-black text-slate-900 dark:text-white leading-tight"
+          >
+            رحلةٌ مع سيرة أم المؤمنين صفية بنت حيي رضي الله عنها، نتعرّف فيها
+            على صبرها، حكمتها، وفضلها العظيم
+            <span class="text-[#c4a136] block mt-1">«دورة صفية بنت حيي»</span>
+          </h1>
+
+          <!-- تفاصيل الحصص والمدة -->
+          <div
+            class="flex flex-wrap gap-6 text-xs font-bold text-slate-800 dark:text-slate-200 bg-white dark:bg-slate-900 p-5 rounded-2xl border border-slate-200/80 dark:border-slate-800 shadow-sm"
+          >
+            <div class="flex items-center gap-3">
+              <div
+                class="w-10 h-10 rounded-xl bg-[#c4a136]/10 text-[#c4a136] flex items-center justify-center text-sm"
+              >
+                <i class="far fa-hourglass-half"></i>
+              </div>
+              <div>
+                <span
+                  class="block text-[10px] text-slate-500 dark:text-slate-400 font-normal"
+                  >مدة البرنامج</span
+                >
+                <span class="text-sm">3 أشهر تفاعلية</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-3">
+              <div
+                class="w-10 h-10 rounded-xl bg-[#c4a136]/10 text-[#c4a136] flex items-center justify-center text-sm"
+              >
+                <i class="fas fa-graduation-cap"></i>
+              </div>
+              <div>
+                <span
+                  class="block text-[10px] text-slate-500 dark:text-slate-400 font-normal"
+                  >نوع الحصص</span
+                >
+                <span class="text-sm">24 جلسة فردية مباشرة</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- رابط مشاهدة الفيديو -->
+          <a
+            href="#"
+            class="inline-flex items-center gap-2.5 text-xs font-bold text-[#c4a136] hover:underline transition"
+          >
+            <span
+              class="w-7 h-7 rounded-full bg-[#c4a136]/20 text-[#c4a136] flex items-center justify-center"
+            >
+              <i class="fas fa-play text-[10px]"></i>
+            </span>
+            <span
+              >استمع لنموذج تعريفي عن سيرة أم المؤمنين صفية بنت حيي رضي الله
+              عنها ومواقفها الخالدة</span
+            >
+          </a>
+
+          <!-- اختيار عدد الأطفال -->
+          <div class="space-y-3 pt-2">
+            <label
+              class="block text-xs font-bold text-slate-800 dark:text-slate-200"
+              >اختر عدد الأطفال:</label
+            >
+            <div class="grid grid-cols-4 gap-3 max-w-md">
+              <button
+                onclick="selectPlan(1, 95)"
+                id="plan-1"
+                class="plan-btn border-2 border-[#c4a136] bg-[#c4a136]/10 text-slate-900 dark:text-white font-bold p-3 rounded-2xl text-center shadow-sm"
+              >
+                <div class="text-sm font-black">1 طفل</div>
+                <div class="text-xs text-[#c4a136] font-bold mt-0.5">$95</div>
+              </button>
+              <button
+                onclick="selectPlan(2, 175)"
+                id="plan-2"
+                class="plan-btn border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-[#c4a136] text-slate-800 dark:text-slate-200 p-3 rounded-2xl text-center"
+              >
+                <div class="text-sm font-bold">2 طفلين</div>
+                <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
+                  $175
+                </div>
+              </button>
+              <button
+                onclick="selectPlan(3, 245)"
+                id="plan-3"
+                class="plan-btn border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-[#c4a136] text-slate-800 dark:text-slate-200 p-3 rounded-2xl text-center"
+              >
+                <div class="text-sm font-bold">3 أطفال</div>
+                <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
+                  $245
+                </div>
+              </button>
+              <button
+                onclick="selectPlan(4, 310)"
+                id="plan-4"
+                class="plan-btn border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-[#c4a136] text-slate-800 dark:text-slate-200 p-3 rounded-2xl text-center"
+              >
+                <div class="text-sm font-bold">4 أطفال</div>
+                <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
+                  $310
+                </div>
+              </button>
+            </div>
+          </div>
+
+          <!-- زر إتمام التسجيل -->
+          <div class="space-y-3 pt-2">
+            <button
+              onclick="openPaymentModal()"
+              class="w-full btn font-black py-4 rounded-2xl text-lg shadow-lg shadow-[#c4a136]/25 hover:scale-[1.01] active:scale-[0.99] transition flex items-center justify-center gap-3"
+            >
+              <span>إتمام التسجيل (<span id="totalPriceBtn">$95</span>)</span>
+              <i class="fas fa-arrow-left text-sm"></i>
+            </button>
+          </div>
+
+          <!-- شارات الضمان والأمان -->
+          <div
+            class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-[11px] text-slate-600 dark:text-slate-400 pt-4 border-t border-slate-200 dark:border-slate-800"
+          >
+            <div class="flex items-center gap-1.5">
+              <i class="fas fa-shield-halved text-[#c4a136]"></i> صبر وثبات
+            </div>
+            <div class="flex items-center gap-1.5">
+              <i class="fas fa-user-shield text-[#c4a136]"></i> VIP حصص خاصة
+            </div>
+            <div class="flex items-center gap-1.5">
+              <i class="fas fa-feather text-[#c4a136]"></i> قيم وأخلاق
+            </div>
+            <div class="flex items-center gap-1.5">
+              <i class="fas fa-lock text-slate-400"></i> دفع آمن 100%
+            </div>
+          </div>
+
+          <!-- وسائل الدفع -->
+          <div class="flex items-center gap-4 text-slate-400 text-xl pt-1">
+            <i class="fab fa-cc-visa hover:text-[#c4a136] transition"></i>
+            <i class="fab fa-cc-mastercard hover:text-[#c4a136] transition"></i>
+            <i
+              class="fab fa-cc-apple-pay hover:text-slate-900 dark:hover:text-white transition"
+            ></i>
+            <i class="fab fa-cc-paypal hover:text-[#c4a136] transition"></i>
+          </div>
+        </div>
+
+        <!-- غلاف الدورة (الجهة اليسرى) -->
+        <div class="lg:col-span-5 order-1 lg:order-2">
+          <div
+            class="relative bg-white dark:bg-slate-900 p-3 rounded-3xl border border-slate-200 dark:border-slate-800 shadow-xl overflow-hidden"
+          >
+            <div
+              class="relative aspect-[4/5] rounded-2xl overflow-hidden flex flex-col justify-between p-6 border border-[#c4a136]/20 bg-cover bg-center bg-no-repeat"
+              style="
+                background-image:
+                  linear-gradient(
+                    to bottom right,
+                    rgba(196, 161, 54, 0.45),
+                    rgba(15, 23, 42, 0.75)
+                  ),
+                  url(./assets/imags/صفية.png);
+              "
+            >
+              <div
+                class="absolute inset-0 bg-black/20 dark:bg-black/40 z-0"
+              ></div>
+
+              <div class="flex justify-between items-center z-10">
+                <span
+                  class="bg-[#c4a136] text-white font-black text-xs px-3.5 py-1.5 rounded-full shadow-md"
+                >
+                  للناشئة 8 - 15 سنة
+                </span>
+                <span
+                  class="bg-white/80 dark:bg-slate-800/80 backdrop-blur-md text-xs font-bold px-3 py-1.5 rounded-full text-slate-800 dark:text-slate-200 border border-[#c4a136]/20"
+                >
+                  ⭐ 4.99 صفية بنت حيي
+                </span>
+              </div>
+
+              <div class="my-auto text-center mb-5 space-y-3 z-10">
+                <div
+                  class="w-20 h-20 mx-auto bg-[#c4a136] text-white rounded-full flex items-center justify-center text-3xl shadow-xl shadow-[#c4a136]/30 cursor-pointer hover:scale-110 transition"
+                >
+                  <i class="fas fa-gem"></i>
+                </div>
+                <div>
+                  <h3 class="text-2xl font-black text-white">
+                    دورة صفية بنت حيي
+                  </h3>
+                  <p class="text-xs font-medium text-slate-200 mt-1">
+                    رحلةٌ مع سيرة أم المؤمنين صفية بنت حيي رضي الله عنها
+                    ومكانتها العالية
+                  </p>
+                </div>
+              </div>
+
+              <div
+                class="bg-white/90 dark:bg-slate-900/90 backdrop-blur-md rounded-xl p-3 grid grid-cols-2 gap-2 text-[11px] font-bold text-center text-slate-800 dark:text-slate-200 z-10 border border-[#c4a136]/30"
+              >
+                <div>✨ فصاحة وحكمة كريمة</div>
+                <div>🤍 ثبات وإيمان راسخ</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTENT SECTION -->
+      <section
+        class="grid lg:grid-cols-12 gap-10 border-t border-slate-200 dark:border-slate-800 pt-12"
+      >
+        <div class="lg:col-span-8 space-y-10">
+          <!-- محاور ومخرجات الدورة -->
+          <div class="space-y-4">
+            <h2
+              class="text-2xl font-black text-slate-900 dark:text-white flex items-center gap-2"
+            >
+              <span
+                class="w-3 h-3 rounded-full bg-[#c4a136] inline-block"
+              ></span>
+              محاور الدورة التعليمية (ماذا سيتعلم أطفالكم؟)
+            </h2>
+            <div
+              class="grid sm:grid-cols-2 gap-3 text-xs font-medium text-slate-700 dark:text-slate-300"
+            >
+              <div
+                class="flex items-start gap-3 p-4 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-800 shadow-sm"
+              >
+                <i
+                  class="fas fa-check-circle text-[#c4a136] text-base mt-0.5 shrink-0"
+                ></i>
+                <div>
+                  <strong
+                    class="block text-slate-900 dark:text-white mb-1 font-bold"
+                    >نسبها الشريف ومولدها:</strong
+                  >
+                  التعريف بهوية أم المؤمنين صفية بنت حيي بن أخطب، وانتسابها
+                  لسلالة الأنبياء من سيدنا هارون عليه السلام.
+                </div>
+              </div>
+
+              <div
+                class="flex items-start gap-3 p-4 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-800 shadow-sm"
+              >
+                <i
+                  class="fas fa-check-circle text-[#c4a136] text-base mt-0.5 shrink-0"
+                ></i>
+                <div>
+                  <strong
+                    class="block text-slate-900 dark:text-white mb-1 font-bold"
+                    >إسلامها وانتقالها إلى بيت النبوة:</strong
+                  >
+                  قصة دخولها في الإسلام، وزواجها المبارك من النبي محمد ﷺ لتكون
+                  أماً للمؤمنين ورمزاً للثبات.
+                </div>
+              </div>
+
+              <div
+                class="flex items-start gap-3 p-4 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-800 shadow-sm"
+              >
+                <i
+                  class="fas fa-check-circle text-[#c4a136] text-base mt-0.5 shrink-0"
+                ></i>
+                <div>
+                  <strong
+                    class="block text-slate-900 dark:text-white mb-1 font-bold"
+                    >أخلاقها، علمها وحلمها:</strong
+                  >
+                  استعراض مواقفها في الحلم، الكرم، الدفاع عن الحق، وتقديرها
+                  لصحبة النبي ﷺ.
+                </div>
+              </div>
+
+              <div
+                class="flex items-start gap-3 p-4 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-800 shadow-sm"
+              >
+                <i
+                  class="fas fa-check-circle text-[#c4a136] text-base mt-0.5 shrink-0"
+                ></i>
+                <div>
+                  <strong
+                    class="block text-slate-900 dark:text-white mb-1 font-bold"
+                    >متابعة واختبارات تفاعلية:</strong
+                  >
+                  تنظيم أنشطة وتقييمات مستمرة لترسيخ المعلومات التاريخية
+                  والأخلاقية في ذهن الطفل.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- المميزات الخاصة بالدورة -->
+          <div
+            class="space-y-4 pt-6 border-t border-slate-200 dark:border-slate-800"
+          >
+            <h2
+              class="text-2xl font-black text-slate-900 dark:text-white flex items-center gap-2"
+            >
+              <span
+                class="w-3 h-3 rounded-full bg-[#c4a136] inline-block"
+              ></span>
+              المميزات الخاصة بدورة «صفية بنت حيي»
+            </h2>
+            <div class="grid sm:grid-cols-2 gap-4 text-xs">
+              <div
+                class="bg-white dark:bg-slate-900 p-5 rounded-2xl border border-slate-200/80 dark:border-slate-800 space-y-2.5 shadow-sm"
+              >
+                <div
+                  class="w-9 h-9 rounded-xl bg-[#c4a136]/10 text-[#c4a136] flex items-center justify-center font-bold text-sm"
+                >
+                  <i class="fas fa-user-graduate"></i>
+                </div>
+                <h3 class="font-bold text-slate-900 dark:text-white text-sm">
+                  جلسات فردية خاصة (1-on-1)
+                </h3>
+                <p class="text-slate-500 dark:text-slate-400 leading-relaxed">
+                  عناية فردية مركزة لكل طالب لضمان التفاعل التام وفهم السيرة
+                  النبوية بعمق.
+                </p>
+              </div>
+
+              <div
+                class="bg-white dark:bg-slate-900 p-5 rounded-2xl border border-slate-200/80 dark:border-slate-800 space-y-2.5 shadow-sm"
+              >
+                <div
+                  class="w-9 h-9 rounded-xl bg-[#c4a136]/10 text-[#c4a136] flex items-center justify-center font-bold text-sm"
+                >
+                  <i class="fas fa-scroll"></i>
+                </div>
+                <h3 class="font-bold text-slate-900 dark:text-white text-sm">
+                  قصص وقيم ملهمة للناشئة
+                </h3>
+                <p class="text-slate-500 dark:text-slate-400 leading-relaxed">
+                  إبراز المواقف المضيئة لأمهات المؤمنين بأسلوب يلامس عقول
+                  الأبناء ويحفزهم.
+                </p>
+              </div>
+
+              <div
+                class="bg-white dark:bg-slate-900 p-5 rounded-2xl border border-slate-200/80 dark:border-slate-800 space-y-2.5 shadow-sm"
+              >
+                <div
+                  class="w-9 h-9 rounded-xl bg-[#c4a136]/10 text-[#c4a136] flex items-center justify-center font-bold text-sm"
+                >
+                  <i class="fas fa-file-alt"></i>
+                </div>
+                <h3 class="font-bold text-slate-900 dark:text-white text-sm">
+                  تقارير دورية لأولياء الأمور
+                </h3>
+                <p class="text-slate-500 dark:text-slate-400 leading-relaxed">
+                  مشاركة مستمرة لنسب تقدم الطالب واستيعابه لدروس السيرة النبوية
+                  الكريمة.
+                </p>
+              </div>
+
+              <div
+                class="bg-white dark:bg-slate-900 p-5 rounded-2xl border border-slate-200/80 dark:border-slate-800 space-y-2.5 shadow-sm"
+              >
+                <div
+                  class="w-9 h-9 rounded-xl bg-[#c4a136]/10 text-[#c4a136] flex items-center justify-center font-bold text-sm"
+                >
+                  <i class="fas fa-clock"></i>
+                </div>
+                <h3 class="font-bold text-slate-900 dark:text-white text-sm">
+                  مواعيد مرنة تناسب جدول الطالب
+                </h3>
+                <p class="text-slate-500 dark:text-slate-400 leading-relaxed">
+                  حرية اختيار الأوقات والأيام المناسبة لجدول الطفل بكل راحة
+                  ويسر.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- الشريط الجانبي -->
+        <div class="lg:col-span-4 space-y-6">
+          <div
+            class="bg-white dark:bg-slate-900 p-6 rounded-3xl border border-slate-200/80 dark:border-slate-800 shadow-sm space-y-4"
+          >
+            <h3
+              class="font-black text-lg text-slate-900 dark:text-white pb-3 border-b border-slate-100 dark:border-slate-800 flex items-center gap-2"
+            >
+              <span class="text-[#c4a136]">🎁</span> حقيبة الدورة المرفقة
+            </h3>
+            <ul
+              class="space-y-3 text-xs font-semibold text-slate-700 dark:text-slate-300"
+            >
+              <li class="flex items-center gap-2.5">
+                <i class="fas fa-check text-[#c4a136] text-[10px]"></i> 24 حصة
+                فردية مكثفة (40 دقيقة للحصة)
+              </li>
+              <li class="flex items-center gap-2.5">
+                <i class="fas fa-check text-[#c4a136] text-[10px]"></i> كتيب
+                سيرة أم المؤمنين صفية بنت حيي (PDF)
+              </li>
+              <li class="flex items-center gap-2.5">
+                <i class="fas fa-check text-[#c4a136] text-[10px]"></i> بطاقات
+                متابعة يومية للآداب والفضائل الأخلاقية
+              </li>
+              <li class="flex items-center gap-2.5">
+                <i class="fas fa-check text-[#c4a136] text-[10px]"></i> شهادة
+                إتمام البرنامج من المنصة
+              </li>
+            </ul>
+          </div>
+
+          <!-- FAQ Card -->
+          <div
+            class="bg-white dark:bg-slate-900 p-6 rounded-3xl border border-slate-200/80 dark:border-slate-800 shadow-sm space-y-4"
+          >
+            <h3
+              class="font-black text-lg text-slate-900 dark:text-white pb-3 border-b border-slate-100 dark:border-slate-800 flex items-center gap-2"
+            >
+              <i class="fas fa-question-circle text-[#c4a136]"></i> أسئلة شائعة
+            </h3>
+            <div class="space-y-2 text-xs">
+              <details
+                class="group bg-slate-50 dark:bg-slate-800/40 p-3.5 rounded-xl cursor-pointer"
+                open
+              >
+                <summary
+                  class="font-bold flex justify-between items-center text-slate-900 dark:text-slate-200"
+                >
+                  <span>ما هي الفئة العمرية المستهدفة في هذه الدورة؟</span>
+                  <span
+                    class="group-open:rotate-180 transition-transform text-[#c4a136]"
+                    >▼</span
+                  >
+                </summary>
+                <p
+                  class="mt-2 text-slate-600 dark:text-slate-400 leading-relaxed"
+                >
+                  تستهدف الدورة الناشئة والأطفال من سن 8 إلى 15 سنة لتعريفهم
+                  بسيرة أمهات المؤمنين والشخصيات الإسلامية العظيمة.
+                </p>
+              </details>
+
+              <details
+                class="group bg-slate-50 dark:bg-slate-800/40 p-3.5 rounded-xl cursor-pointer"
+              >
+                <summary
+                  class="font-bold flex justify-between items-center text-slate-900 dark:text-slate-200"
+                >
+                  <span>كيف تتميز الحصص الفردية في إيصال المعلومة للطفل؟</span>
+                  <span
+                    class="group-open:rotate-180 transition-transform text-[#c4a136]"
+                    >▼</span
+                  >
+                </summary>
+                <p
+                  class="mt-2 text-slate-600 dark:text-slate-400 leading-relaxed"
+                >
+                  تعتمد على الحوار التفاعلي، تبسيط القصص التاريخية، ومناقشة
+                  الدروس المستفادة بأسلوب شيق يناسب استيعاب الناشئة.
+                </p>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PAYMENT MODAL -->
+      <div
+        id="paymentModal"
+        class="fixed inset-0 bg-slate-950/70 backdrop-blur-sm hidden flex justify-center items-center p-4 z-50 transition-all"
+      >
+        <div
+          class="bg-white dark:bg-slate-900 rounded-3xl p-6 md:p-8 max-w-md w-full border border-slate-200 dark:border-slate-800 shadow-2xl relative space-y-5"
+        >
+          <button
+            onclick="closePaymentModal()"
+            class="absolute top-5 left-5 text-slate-400 hover:text-slate-600 dark:hover:text-white transition text-lg"
+          >
+            ✕
+          </button>
+
+          <div>
+            <h3 class="text-xl font-black text-slate-900 dark:text-white">
+              إتمام التسجيل في الدورة
+            </h3>
+            <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">
+              الدورة:
+              <span class="font-bold text-[#c4a136]">دورة صفية بنت حيي</span>
+              (<span id="modalPlanText">1 طفل - $95</span>)
+            </p>
+          </div>
+
+          <form onsubmit="handleFormSubmit(event)" class="space-y-3 text-xs">
+            <div>
+              <label
+                class="block font-bold mb-1.5 text-slate-800 dark:text-slate-200"
+                >اسم الطفل الكامل</label
+              >
+              <input
+                type="text"
+                required
+                placeholder="أدخل اسم الطفل"
+                class="w-full px-4 py-3 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-[#c4a136] text-xs"
+              />
+            </div>
+            <div>
+              <label
+                class="block font-bold mb-1.5 text-slate-800 dark:text-slate-200"
+                >البريد الإلكتروني لولي الأمر</label
+              >
+              <input
+                type="email"
+                required
+                placeholder="name@example.com"
+                class="w-full px-4 py-3 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-[#c4a136] text-xs"
+              />
+            </div>
+            <div>
+              <label
+                class="block font-bold mb-1.5 text-slate-800 dark:text-slate-200"
+                >رقم الهاتف (واتساب)</label
+              >
+              <input
+                type="tel"
+                required
+                placeholder="+966 50 000 0000"
+                class="w-full px-4 py-3 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-[#c4a136] text-xs"
+              />
+            </div>
+
+            <div class="pt-2">
+              <button
+                type="submit"
+                class="w-full btn font-black py-3.5 rounded-xl text-sm transition shadow-lg shadow-[#c4a136]/20"
+              >
+                تأكيد والدفع (<span id="finalPayPrice">$95</span>)
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- 4️⃣ قسم في رحاب أمهات المؤمنين -->
+      <div class="space-y-8">
+        <div
+          class="flex items-center justify-between border-r-4 border-rose-500 pr-4"
+        >
+          <div class="flex items-center gap-3">
+            <div
+              class="w-12 h-12 rounded-2xl bg-rose-100 dark:bg-rose-500/10 flex items-center justify-center text-2xl"
+            >
+              📖
+            </div>
+            <div>
+              <h2
+                class="text-2xl md:text-3xl font-extrabold text-slate-900 dark:text-white"
+              >
+                في رحاب أمهات المؤمنين
+              </h2>
+              <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">
+                سيرة عطرة وقيم عظيمة تُزرع في نفوس أبنائنا وبناتنا بمحبة
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid gap-8 md:grid-cols-3">
+          <!-- دورة 1 -->
+          <div
+            class="group rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-md hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between overflow-hidden min-h-[500px]"
+          >
+            <div>
+              <div class="relative h-90 overflow-hidden">
+                <img
+                  src="./assets/imags/ميمونة.png"
+                  alt="ميمونة بنت الحارث"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"
+                ></div>
+                <span
+                  class="absolute bottom-3 right-3 px-3 py-1 rounded-full text-xs font-semibold bg-[#C5A059] text-white backdrop-blur-md"
+                >
+                  من 7 إلى 12 سنة
+                </span>
+              </div>
+              <div class="p-6">
+                <h3
+                  class="text-xl font-bold text-slate-900 dark:text-white group-hover:text-[#C5A059] transition"
+                >
+                  ميمونة بنت الحارث ( رضي الله عنها )
+                </h3>
+                <p
+                  class="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400"
+                >
+                  رحلةٌ مع سيرة أم المؤمنين ميمونة بنت الحارث رضي الله عنها،
+                  تعرّف فيها على فضائلها، ومكانتها،
+                </p>
+              </div>
+            </div>
+            <div
+              class="px-6 pb-6 pt-4 border-t border-slate-100 dark:border-slate-800/60 flex items-center justify-between"
+            >
+              <div
+                class="flex flex-col text-xs text-slate-500 dark:text-slate-400 gap-0.5"
+              >
+                <span>⏱️ المدة: 3 أشهر</span>
+                <span>📅 الجلسات: 24 جلسة</span>
+              </div>
+              <a
+                href="./maymunah-course.html"
+                class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#C5A059] hover:bg-[#C5A059] text-white font-semibold text-xs transition-colors shadow-sm"
+              >
+                تفاصيل الدورة <span>←</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- دورة 2 -->
+          <div
+            class="group rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-md hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between overflow-hidden min-h-[500px]"
+          >
+            <div>
+              <div class="relative h-90 overflow-hidden">
+                <img
+                  src="./assets/imags/صفية.png"
+                  alt="صفية بنت حيي"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"
+                ></div>
+                <span
+                  class="absolute bottom-3 right-3 px-3 py-1 rounded-full text-xs font-semibold bg-[#C5A059] text-white backdrop-blur-md"
+                >
+                  من 6 إلى 11 سنة
+                </span>
+              </div>
+              <div class="p-6">
+                <h3
+                  class="text-xl font-bold text-slate-900 dark:text-white group-hover:text-[#C5A059] transition"
+                >
+                  صفية بنت حيي ( رضي الله عنها )
+                </h3>
+                <p
+                  class="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400"
+                >
+                  نتعرف على سيرة فاطمة بنت أسد رضي الله عنها، ونستضيء بما تحمله
+                  حياتها من مواقف ودروس نافعة.
+                </p>
+              </div>
+            </div>
+            <div
+              class="px-6 pb-6 pt-4 border-t border-slate-100 dark:border-slate-800/60 flex items-center justify-between"
+            >
+              <div
+                class="flex flex-col text-xs text-slate-500 dark:text-slate-400 gap-0.5"
+              >
+                <span>⏱️ المدة: شهرين</span>
+                <span>📅 الجلسات: 16 جلسة</span>
+              </div>
+              <a
+                href="./safiyyah-bint-huyayy-course.html"
+                class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#C5A059] hover:bg-[#C5A059] text-white font-semibold text-xs transition-colors shadow-sm"
+              >
+                تفاصيل الدورة <span>←</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- دورة 3 -->
+          <div
+            class="group rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-md hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between overflow-hidden min-h-[500px]"
+          >
+            <div>
+              <div class="relative h-90 overflow-hidden">
+                <img
+                  src="./assets/imags/زينب.png"
+                  alt="زينب بنت خزيمة"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"
+                ></div>
+                <span
+                  class="absolute bottom-3 right-3 px-3 py-1 rounded-full text-xs font-semibold bg-[#C5A059] text-white backdrop-blur-md"
+                >
+                  من 8 إلى 13 سنة
+                </span>
+              </div>
+              <div class="p-6">
+                <h3
+                  class="text-xl font-bold text-slate-900 dark:text-white group-hover:text-[#C5A059] transition"
+                >
+                  زينب بنت خزيمة ( رضي الله عنها )
+                </h3>
+                <p
+                  class="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400"
+                >
+                  غرس مفهوم الحياء العالي والتربية الإيمانية على نهج بيت النبوة.
+                </p>
+              </div>
+            </div>
+            <div
+              class="px-6 pb-6 pt-4 border-t border-slate-100 dark:border-slate-800/60 flex items-center justify-between"
+            >
+              <div
+                class="flex flex-col text-xs text-slate-500 dark:text-slate-400 gap-0.5"
+              >
+                <span>⏱️ المدة: 3 أشهر</span>
+                <span>📅 الجلسات: 24 جلسة</span>
+              </div>
+              <a
+                href="./zaynab-bint-khuzaymah-course.html"
+                class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#C5A059] hover:bg-[#C5A059] text-white font-semibold text-xs transition-colors shadow-sm"
+              >
+                تفاصيل الدورة <span>←</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid justify-end pt-4">
+        <a
+          href="./Educational.html"
+          class="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-[#c4a136]/10 hover:bg-[#c4a136]/20 text-[#c4a136] border border-[#c4a136]/30 font-bold text-xs transition shadow-sm hover:scale-105 active:scale-95"
+        >
+          <span>المزيد من الدورات</span>
+          <i class="fas fa-arrow-left text-xs"></i>
+        </a>
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer
+      class="bg-slate-100 dark:bg-[#070D1E] text-slate-800 dark:text-white pt-16 pb-8 transition-colors border-t border-slate-200 dark:border-slate-800"
+    >
+      <div class="max-w-7xl mx-auto px-6 lg:px-12 grid md:grid-cols-4 gap-10">
+        <div>
+          <h3 class="text-xl font-bold mb-4">من نحن</h3>
+          <p
+            class="text-slate-600 dark:text-slate-300 leading-loose text-xs font-medium"
+          >
+            منصة تعليمية مرخّصة متخصصة في تعليم السيرة النبوية والتربية
+            الإسلامية بأساليب عصرية وتفاعلية تناسب جميع الأعمار.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="text-xl font-bold mb-4">روابط</h3>
+          <ul
+            class="space-y-2.5 text-slate-600 dark:text-slate-300 text-xs font-semibold"
+          >
+            <li class="hover:text-[#c4a136] transition cursor-pointer">
+              الرئيسية
+            </li>
+            <li class="hover:text-[#c4a136] transition cursor-pointer">
+              من نحن
+            </li>
+            <li class="hover:text-[#c4a136] transition cursor-pointer">
+              الدورات
+            </li>
+            <li class="hover:text-[#c4a136] transition cursor-pointer">
+              تواصل معنا
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-xl font-bold mb-4">تواصل معنا</h3>
+          <ul
+            class="space-y-2.5 text-slate-600 dark:text-slate-300 text-xs font-semibold"
+          >
+            <li>📞 +90 000 000 00</li>
+            <li>📧 info@example.com</li>
+            <li>📍 Istanbul, Turkey</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-xl font-bold mb-4">منصتنا</h3>
+          <p
+            class="text-slate-600 dark:text-slate-300 leading-loose text-xs font-medium"
+          >
+            هدفنا بناء جيل واعٍ بسيرة العظماء والقيم النبيلة، مع تجربة تعليمية
+            حديثة وممتعة.
+          </p>
+        </div>
+      </div>
+
+      <div
+        class="border-t border-slate-200 dark:border-slate-800/80 mt-10 pt-6 text-center text-slate-500 dark:text-slate-400 text-xs"
+      >
+        © 2026 جميع الحقوق محفوظة | منصة غاية التعليمية
+      </div>
+    </footer>
+
+    <!-- SCRIPT LOGIC -->
+    <script>
+      // 1. إدارة تبديل الثيم الموحد
+      const htmlElement = document.documentElement;
+      const themeToggle = document.getElementById("theme-toggle");
+      const mobileThemeToggle = document.getElementById("mobile-theme-toggle");
+      const moonIcon = document.getElementById("moon-icon");
+      const sunIcon = document.getElementById("sun-icon");
+      const mobileMoonIcon = document.getElementById("mobile-moon-icon");
+      const mobileSunIcon = document.getElementById("mobile-sun-icon");
+
+      function updateThemeUI(isDark) {
+        if (isDark) {
+          htmlElement.classList.add("dark");
+          if (moonIcon) moonIcon.classList.add("hidden");
+          if (sunIcon) sunIcon.classList.remove("hidden");
+          if (mobileMoonIcon) mobileMoonIcon.classList.add("hidden");
+          if (mobileSunIcon) mobileSunIcon.classList.remove("hidden");
+        } else {
+          htmlElement.classList.remove("dark");
+          if (moonIcon) moonIcon.classList.remove("hidden");
+          if (sunIcon) sunIcon.classList.add("hidden");
+          if (mobileMoonIcon) mobileMoonIcon.classList.remove("hidden");
+          if (mobileSunIcon) mobileSunIcon.classList.add("hidden");
+        }
+      }
+
+      function toggleTheme() {
+        const isDark = htmlElement.classList.contains("dark");
+        const nextState = !isDark;
+        localStorage.setItem("theme", nextState ? "dark" : "light");
+        updateThemeUI(nextState);
+      }
+
+      const savedTheme = localStorage.getItem("theme");
+      if (
+        savedTheme === "dark" ||
+        (!savedTheme &&
+          window.matchMedia("(prefers-color-scheme: dark)").matches)
+      ) {
+        updateThemeUI(true);
+      } else {
+        updateThemeUI(false);
+      }
+
+      if (themeToggle) themeToggle.addEventListener("click", toggleTheme);
+      if (mobileThemeToggle)
+        mobileThemeToggle.addEventListener("click", toggleTheme);
+
+      // 2. القائمة المتنقلة للموبايل
+      const menuBtn = document.getElementById("menuBtn");
+      const mobileMenu = document.getElementById("mobileMenu");
+      const menuIcon = document.getElementById("menuIcon");
+
+      if (menuBtn && mobileMenu) {
+        menuBtn.addEventListener("click", () => {
+          if (
+            mobileMenu.style.maxHeight === "0px" ||
+            mobileMenu.style.maxHeight === ""
+          ) {
+            mobileMenu.style.maxHeight = mobileMenu.scrollHeight + "px";
+            menuIcon.classList.replace("fa-bars", "fa-xmark");
+          } else {
+            mobileMenu.style.maxHeight = "0px";
+            menuIcon.classList.replace("fa-xmark", "fa-bars");
+          }
+        });
+      }
+
+      // 3. اختيار الباقات وتحديث الأسعار
+      function selectPlan(kids, price) {
+        document.querySelectorAll(".plan-btn").forEach((btn) => {
+          btn.classList.remove(
+            "border-2",
+            "border-[#c4a136]",
+            "bg-[#c4a136]/10",
+          );
+          btn.classList.add(
+            "border",
+            "border-slate-200",
+            "dark:border-slate-800",
+            "bg-white",
+            "dark:bg-slate-900",
+          );
+          const priceText = btn.querySelector("div:last-child");
+          if (priceText) {
+            priceText.classList.remove("text-[#c4a136]", "font-bold");
+            priceText.classList.add("text-slate-500", "dark:text-slate-400");
+          }
+        });
+
+        const activeBtn = document.getElementById(`plan-${kids}`);
+        activeBtn.classList.remove(
+          "border",
+          "border-slate-200",
+          "dark:border-slate-800",
+          "bg-white",
+          "dark:bg-slate-900",
+        );
+        activeBtn.classList.add(
+          "border-2",
+          "border-[#c4a136]",
+          "bg-[#c4a136]/10",
+        );
+
+        const activePriceText = activeBtn.querySelector("div:last-child");
+        if (activePriceText) {
+          activePriceText.classList.remove(
+            "text-slate-500",
+            "dark:text-slate-400",
+          );
+          activePriceText.classList.add("text-[#c4a136]", "font-bold");
+        }
+
+        document.getElementById("totalPriceBtn").innerText = `$${price}`;
+        document.getElementById("finalPayPrice").innerText = `$${price}`;
+        document.getElementById("modalPlanText").innerText =
+          `${kids} ${kids === 1 ? "طفل" : "أطفال"} - $${price}`;
+      }
+
+      // 4. إدارة نافذة الدفع
+      function openPaymentModal() {
+        document.getElementById("paymentModal").classList.remove("hidden");
+      }
+
+      function closePaymentModal() {
+        document.getElementById("paymentModal").classList.add("hidden");
+      }
+
+      function handleFormSubmit(e) {
+        e.preventDefault();
+        alert(
+          "تم استلام طلب التسجيل في دورة صفية بنت حيي بنجاح! سيتم التواصل معكم عبر الواتساب لتأكيد المواعيد.",
+        );
+        closePaymentModal();
+      }
+    </script>
+  </body>
+</html>

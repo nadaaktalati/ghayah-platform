@@ -1,0 +1,1174 @@
+<!doctype html>
+<html lang="ar" dir="rtl" class="">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>منصة غاية التعليمية -   دوراتنا التعليمية </title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+      };
+    </script>
+
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <!-- Google Fonts (Almarai) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./assets/css/style.css" />
+
+    <style>
+      body {
+        font-family: "Almarai", sans-serif;
+      }
+      .btn {
+        background-color: #c9a23a;
+        color: white;
+      }
+      .btn:hover {
+        background-color: #b08d2e;
+      }
+    </style>
+  </head>
+
+  <body
+    class="bg-[#F7F7FB] text-[#111E35] dark:bg-[#0B1229] dark:text-white transition-colors duration-500 overflow-x-hidden"
+  >
+    <!-- Navbar -->
+    <nav
+      class="sticky headline top-0 z-50 w-full border-b border-black/5 dark:border-white/10 bg-white/90 dark:bg-[#111E35]/95 backdrop-blur-xl shadow-lg shadow-black/5 transition-colors duration-500"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-8 lg:px-8">
+        <div class="h-[86px] flex items-center justify-between w-full gap-4">
+          <!-- Logo -->
+          <a href="#" class="flex items-center gap-3 shrink-0">
+            <img
+              src="./assets/imags/لقطة شاشة 2026-06-25 010411.png"
+              alt="Logo"
+              class="w-12 h-12 object-contain rounded-2xl"
+            />
+            <span
+              class="hidden sm:block text-[#111E35] dark:text-white font-extrabold text-base lg:text-lg"
+            >
+              منصة غاية 
+            </span>
+          </a>
+
+          <!-- Desktop Navigation Links -->
+          <div
+            class="hidden lg:flex items-center gap-7 xl:gap-10 text-[#111E35] dark:text-white font-bold"
+          >
+            <a
+              href="./index.html"
+              class="relative inline-block py-3 transition-colors duration-300 hover:text-[#C9A23A] after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-full after:h-[2px] after:bg-[#C9A23A] after:scale-x-0 after:origin-center after:transition-transform after:duration-300 hover:after:scale-x-100"
+              >الرئيسية</a
+            >
+            <a
+              href="./About-Us.html"
+              class="relative inline-block py-3 transition-colors duration-300 hover:text-[#C9A23A] after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-full after:h-[2px] after:bg-[#C9A23A] after:scale-x-0 after:origin-center after:transition-transform after:duration-300 hover:after:scale-x-100"
+              >عن المنصة</a
+            >
+            <a
+              href="./Educational.html"
+              class="relative inline-block py-3 transition-colors duration-300 hover:text-[#C9A23A] after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-full after:h-[2px] after:bg-[#C9A23A] after:scale-x-0 after:origin-center after:transition-transform after:duration-300 hover:after:scale-x-100"
+              >دوراتنا</a
+            >
+            <a
+              href="./Local.opinions.html"
+              class="relative inline-block py-3 transition-colors duration-300 hover:text-[#C9A23A] after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-full after:h-[2px] after:bg-[#C9A23A] after:scale-x-0 after:origin-center after:transition-transform after:duration-300 hover:after:scale-x-100"
+              >آراء الأهالي</a
+            >
+            <a
+              href="./Communication.html"
+              class="relative inline-block py-3 transition-colors duration-300 hover:text-[#C9A23A] after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-full after:h-[2px] after:bg-[#C9A23A] after:scale-x-0 after:origin-center after:transition-transform after:duration-300 hover:after:scale-x-100"
+              >تواصل معنا</a
+            >
+          </div>
+
+          <!-- Desktop Actions (Theme Toggle & Join Btn) -->
+          <div class="hidden lg:flex items-center gap-3">
+            <button
+              id="theme-toggle"
+              type="button"
+              aria-label="تبديل الوضع الليلي والنهاري"
+              class="w-12 h-12 rounded-full bg-[#111E35] dark:bg-[#ffffff] text-white dark:text-[#111E35] shadow-lg flex items-center justify-center transition-all duration-300 hover:scale-110 hover:shadow-xl"
+            >
+              <i id="moon-icon" class="fa-solid fa-moon"></i>
+              <i id="sun-icon" class="fa-solid fa-sun hidden"></i>
+            </button>
+            <a
+              href="#"
+              class="btn px-7 py-3 rounded-full font-extrabold shadow-md shadow-[#C9A23A]/20 transition-all duration-300 hover:scale-105 hover:shadow-xl"
+            >
+              انضم الآن
+            </a>
+          </div>
+
+          <!-- Mobile Actions Buttons -->
+          <div class="lg:hidden flex items-center gap-2">
+            <button
+              id="mobile-theme-toggle"
+              type="button"
+              aria-label="تبديل الوضع الليلي والنهاري"
+              class="w-11 h-11 rounded-full bg-[#111E35] dark:bg-[#FFFFFF] text-white dark:text-[#111E35] shadow-md flex items-center justify-center transition-all duration-300"
+            >
+              <i id="mobile-moon-icon" class="fa-solid fa-moon"></i>
+              <i id="mobile-sun-icon" class="fa-solid fa-sun hidden"></i>
+            </button>
+
+            <button
+              id="menuBtn"
+              type="button"
+              class="w-11 h-11 rounded-xl border border-gray-200 dark:border-white/10 text-[#111E35] dark:text-white text-2xl flex items-center justify-center focus:outline-none"
+            >
+              <i id="menuIcon" class="fa-solid fa-bars"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile Menu Links -->
+      <div
+        id="mobileMenu"
+        class="lg:hidden max-h-0 overflow-hidden bg-white dark:bg-[#111E35] border-t border-gray-100 dark:border-white/10 transition-all duration-500 ease-in-out"
+      >
+        <div class="px-5 py-5 space-y-3">
+          <a
+            href="./index.html"
+            class="mobile-link block px-4 py-3 rounded-xl text-[#111E35] dark:text-white font-bold hover:bg-[#C9A23A]/15 hover:text-[#C9A23A] transition-all duration-300"
+            >الرئيسية</a
+          >
+          <a
+            href="./About-Us.html"
+            class="mobile-link block px-4 py-3 rounded-xl text-[#111E35] dark:text-white font-bold hover:bg-[#C9A23A]/15 hover:text-[#C9A23A] transition-all duration-300"
+            >عن المنصة</a
+          >
+          <a
+            href="./Educational.html"
+            class="mobile-link block px-4 py-3 rounded-xl text-[#111E35] dark:text-white font-bold hover:bg-[#C9A23A]/15 hover:text-[#C9A23A] transition-all duration-300"
+            >دوراتنا</a
+          >
+          <a
+            href="./Local.opinions.html"
+            class="mobile-link block px-4 py-3 rounded-xl text-[#111E35] dark:text-white font-bold hover:bg-[#C9A23A]/15 hover:text-[#C9A23A] transition-all duration-300"
+            >آراء الأهالي</a
+          >
+          <a
+            href="./Communication.html"
+            class="mobile-link block px-4 py-3 rounded-xl text-[#111E35] dark:text-white font-bold hover:bg-[#C9A23A]/15 hover:text-[#C9A23A] transition-all duration-300"
+            >تواصل معنا</a
+          >
+          <a
+            href="#"
+            class="mobile-link block text-center btn px-7 py-3 rounded-full font-extrabold shadow-md transition-all duration-300 hover:scale-[1.02]"
+            >انضم الآن</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <section
+      class="relative bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-white overflow-hidden min-h-[60vh] sm:min-h-[70vh] flex items-center justify-center transition-colors duration-300"
+    >
+      <div
+        class="absolute top-[-10%] left-[10%] w-[20rem] bg-cyan-500/10 rounded-full blur-[80px] pointer-events-none"
+      ></div>
+      <div
+        class="absolute bottom-[-20%] right-[10%] w-[20rem] bg-blue-600/10 rounded-full blur-[80px] pointer-events-none"
+      ></div>
+
+      <div
+        class="absolute inset-0 bg-[linear-gradient(to_right,#e2e8f0_1px,transparent_1px),linear-gradient(to_bottom,#e2e8f0_1px,transparent_1px)] dark:bg-[linear-gradient(to_right,#1e293b_1px,transparent_1px),linear-gradient(to_bottom,#1e293b_1px,transparent_1px)] bg-[size:3rem_3rem] [mask-image:radial-gradient(ellipse_70%_60%_at_50%_50%,#000_75%,transparent_100%)] opacity-30 dark:opacity-20"
+      ></div>
+
+      <div
+        class="container mx-auto px-6 relative z-10 py-12 flex flex-col items-center justify-center text-center"
+      >
+        <div class="max-w-2xl flex flex-col items-center space-y-5">
+          <div class="p-5">
+            <span
+              class="inline-flex items-center px-4 py-2 rounded-full border border-slate-200 dark:border-white/10 bg-white/70 dark:bg-white/5 backdrop-blur-xl text-slate-600 dark:text-slate-300"
+            >
+              ✨ دوراتنا التعليمية
+            </span>
+          </div>
+
+          <h1
+            class="text-2xl sm:text-3xl lg:text-4xl font-black tracking-tight leading-[1.8] mt-5"
+          >
+            رحلة في القرآن الكريم واللغة العربية
+            <span class="block mt-5">وسير الصالحين</span>
+          </h1>
+
+          <p
+            class="text-sm text-slate-600 dark:text-slate-400 max-w-xl font-bold mt-7"
+          >
+            رحلة تعليمية تجمع بين نور القرآن الكريم وجمال اللغة العربية، مع
+            تعلّم سِيَر الخلفاء الراشدين وأمهات المؤمنين رضي الله عنهم، بأسلوب
+            مبسط يُنمّي الهوية والمعرفة الإيمانية لدى أبنائكم.
+          </p>
+
+          <div
+            class="flex flex-col sm:flex-row items-center justify-center gap-3 pt-4 mt-5 w-full sm:w-auto"
+          >
+            <a
+              href="#"
+              class="px-9 py-3 rounded-lg bg-[#c4a136] text-white font-semibold text-sm shadow-md hover:bg-[#c4a136] hover:shadow-lg transition-all duration-300 transform hover:-translate-y-0.5"
+            >
+              ابدأ الآن
+            </a>
+
+            <a
+              href="#"
+              class="px-6 py-3 rounded-lg bg-white dark:bg-slate-900/60 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 font-semibold text-sm hover:bg-slate-100 dark:hover:bg-slate-800/80 hover:text-slate-900 dark:hover:text-white transition-all duration-300 transform hover:-translate-y-0.5"
+            >
+              تصفح دوراتنا
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="programs" class="py-10">
+      <div class="max-w-3xl mx-auto text-center space-y-4 p-6">
+        <h2
+          class="text-3xl md:text-4xl font-bold tracking-tight text-[#c4a136]"
+        >
+          مسارات تعليمية متكاملة
+        </h2>
+        <div class="w-16 h-1 mx-auto rounded-full mt-2"></div>
+        <p class="text-lg mx-auto">
+          صُممت برامجنا لتساعد أبناءكم على اكتساب العلم وبناء الشخصية في بيئة
+          تعليمية تفاعلية حديثة.
+        </p>
+      </div>
+    </section>
+
+    <section
+      id="courses"
+      class="relative py-24 px-4 from-slate-50 via-amber-50/20 to-slate-50 dark:from-slate-950 dark:via-slate-900 dark:to-slate-950 transition-colors duration-500 overflow-hidden"
+      dir="rtl"
+    >
+      <div class="relative max-w-7xl mx-auto space-y-16">
+        <!-- 1️⃣ قسم القرآن الكريم -->
+        <div class="space-y-8">
+          <div
+            class="flex items-center justify-between border-r-4 border-emerald-500 pr-4"
+          >
+            <div class="flex items-center gap-3">
+              <div
+                class="w-12 h-12 rounded-2xl bg-emerald-100 dark:bg-emerald-500/10 flex items-center justify-center text-2xl"
+              >
+                🕌
+              </div>
+              <div>
+                <h2
+                  class="text-2xl md:text-3xl font-extrabold text-slate-900 dark:text-white"
+                >
+                  برامج قرآنية متكاملة
+                </h2>
+                <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">
+                  حلقات متقنة في التلاوة والحفظ والتجويد
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid gap-8 md:grid-cols-3">
+            <!-- دورة 1 -->
+            <div
+              class="group rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-md hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between overflow-hidden min-h-[500px]"
+            >
+              <div>
+                <div class="relative h-90 overflow-hidden">
+                  <img
+                    src="./assets/imags/دورة صغار القرآن.jpg"
+                    alt="دورة صغار القرآن"
+                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
+                  <div
+                    class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"
+                  ></div>
+                  <span
+                    class="absolute bottom-3 right-3 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-600 text-white backdrop-blur-md"
+                  >
+                    من 5 إلى 8 سنوات
+                  </span>
+                </div>
+                <div class="p-6">
+                  <h3
+                    class="text-xl font-bold text-slate-900 dark:text-white group-hover:text-emerald-600 transition"
+                  >
+                    دورة صغار القرآن
+                  </h3>
+                  <p
+                    class="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400"
+                  >
+                    حفظ قصار السور بطريقة التكرار والترديد المشوق مع فهم المعاني
+                    البسيطة.
+                  </p>
+                </div>
+              </div>
+              <div
+                class="px-6 pb-6 pt-4 border-t border-slate-100 dark:border-slate-800/60 flex items-center justify-between"
+              >
+                <div
+                  class="flex flex-col text-xs text-slate-500 dark:text-slate-400 gap-0.5"
+                >
+                  <span>⏱️ المدة: 3 أشهر</span>
+                  <span>📅 الجلسات: 24 جلسة</span>
+                </div>
+                <a
+                  href="./quran-for-kids.html"
+                  class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-xs transition-colors shadow-sm"
+                >
+                  تفاصيل الدورة <span>←</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- دورة 2 -->
+            <div
+              class="group rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-md hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between overflow-hidden min-h-[500px]"
+            >
+              <div>
+                <div class="relative h-90 overflow-hidden">
+                  <img
+                    src="./assets/imags/دورة فرسان الترتيل.jpg 1.jpg"
+                    alt="دورة فرسان الترتيل"
+                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
+                  <div
+                    class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"
+                  ></div>
+                  <span
+                    class="absolute bottom-3 right-3 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-600 text-white backdrop-blur-md"
+                  >
+                    من 8 إلى 12 سنة
+                  </span>
+                </div>
+                <div class="p-6">
+                  <h3
+                    class="text-xl font-bold text-slate-900 dark:text-white group-hover:text-emerald-600 transition"
+                  >
+                    دورة فرسان الترتيل
+                  </h3>
+                  <p
+                    class="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400"
+                  >
+                    تصحيح التلاوة وتطبيق أحكام التجويد الميسرة لإتقان قراءة كتاب
+                    الله.
+                  </p>
+                </div>
+              </div>
+              <div
+                class="px-6 pb-6 pt-4 border-t border-slate-100 dark:border-slate-800/60 flex items-center justify-between"
+              >
+                <div
+                  class="flex flex-col text-xs text-slate-500 dark:text-slate-400 gap-0.5"
+                >
+                  <span>⏱️ المدة: 3 أشهر</span>
+                  <span>📅 الجلسات: 24 جلسة</span>
+                </div>
+                <a
+                  href="./assets/tartil-knights.html"
+                  class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-xs transition-colors shadow-sm"
+                >
+                  تفاصيل الدورة <span>←</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- دورة 3 -->
+            <div
+              class="group rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-md hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between overflow-hidden min-h-[500px]"
+            >
+              <div>
+                <div class="relative h-90 overflow-hidden">
+                  <img
+                    src="./assets/imags/الحافظ الصغير.jpg"
+                    alt="دورة الحافظ الصغير"
+                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
+                  <div
+                    class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"
+                  ></div>
+                  <span
+                    class="absolute bottom-3 right-3 px-3 py-1 rounded-full text-xs font-semibold bg-teal-600 text-white backdrop-blur-md"
+                  >
+                    من 9 إلى 13 سنة
+                  </span>
+                </div>
+                <div class="p-6">
+                  <h3
+                    class="text-xl font-bold text-slate-900 dark:text-white group-hover:text-teal-600 transition"
+                  >
+                    دورة الحافظ الصغير
+                  </h3>
+                  <p
+                    class="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400"
+                  >
+                    برنامج مكثف لضبط وتحفيظ الأجزاء الأخيرة مع خطة مراجعة راسخة.
+                  </p>
+                </div>
+              </div>
+              <div
+                class="px-6 pb-6 pt-4 border-t border-slate-100 dark:border-slate-800/60 flex items-center justify-between"
+              >
+                <div
+                  class="flex flex-col text-xs text-slate-500 dark:text-slate-400 gap-0.5"
+                >
+                  <span>⏱️ المدة: 4 أشهر</span>
+                  <span>📅 الجلسات: 32 جلسة</span>
+                </div>
+                <a
+                  href="./hafez-small.html"
+                  class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-teal-600 hover:bg-teal-700 text-white font-semibold text-xs transition-colors shadow-sm"
+                >
+                  تفاصيل الدورة <span>←</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2️⃣ قسم برامج اللغة العربية -->
+        <div class="space-y-8">
+          <div
+            class="flex items-center justify-between border-r-4 border-amber-500 pr-4"
+          >
+            <div class="flex items-center gap-3">
+              <div
+                class="w-12 h-12 rounded-2xl bg-amber-100 dark:bg-amber-500/10 flex items-center justify-center text-2xl"
+              >
+                📚
+              </div>
+              <div>
+                <h2
+                  class="text-2xl md:text-3xl font-extrabold text-slate-900 dark:text-white"
+                >
+                  برامج متكاملة للغة العربية
+                </h2>
+                <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">
+                  رحلة ممتعة لإتقان القراءة والكتابة وتنمية الفصاحة والثقة
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid gap-8 md:grid-cols-3">
+            <!-- دورة 1 -->
+            <div
+              class="group rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-md hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between overflow-hidden min-h-[500px]"
+            >
+              <div>
+                <div class="relative h-90 overflow-hidden">
+                  <img
+                    src="./assets/imags/دورة لغتي الجميلة.jpg"
+                    alt="دورة لغتي الجميلة"
+                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
+                  <div
+                    class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"
+                  ></div>
+                  <span
+                    class="absolute bottom-3 right-3 px-3 py-1 rounded-full text-xs font-semibold bg-yellow-500 text-white backdrop-blur-md"
+                  >
+                    من 5 إلى 7 سنوات
+                  </span>
+                </div>
+                <div class="p-6">
+                  <h3
+                    class="text-xl font-bold text-slate-900 dark:text-white group-hover:text-yellow-600 transition"
+                  >
+                    دورة لغتي الجميلة
+                  </h3>
+                  <p
+                    class="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400"
+                  >
+                    تعلم الحركات ومخارج الحروف والقراءة التفاعلية الأولى .
+                  </p>
+                </div>
+              </div>
+              <div
+                class="px-6 pb-6 pt-4 border-t border-slate-100 dark:border-slate-800/60 flex items-center justify-between"
+              >
+                <div
+                  class="flex flex-col text-xs text-slate-500 dark:text-slate-400 gap-0.5"
+                >
+                  <span>⏱️ المدة: 3 أشهر</span>
+                  <span>📅 الجلسات: 24 جلسة</span>
+                </div>
+                <a
+                  href="./arabic-letters.html"
+                  class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-yellow-500 hover:bg-yellow-600 text-white font-semibold text-xs transition-colors shadow-sm"
+                >
+                  تفاصيل الدورة <span>←</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- دورة 2 -->
+            <div
+              class="group rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-md hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between overflow-hidden min-h-[500px]"
+            >
+              <div>
+                <div class="relative h-90 overflow-hidden">
+                  <img
+                    src="./assets/imags/دورة عباقرة الإملاء.jpg"
+                    alt="دورة عباقرة الإملاء"
+                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
+                  <div
+                    class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"
+                  ></div>
+                  <span
+                    class="absolute bottom-3 right-3 px-3 py-1 rounded-full text-xs font-semibold bg-yellow-500 text-white backdrop-blur-md"
+                  >
+                    من 8 إلى 11 سنة
+                  </span>
+                </div>
+                <div class="p-6">
+                  <h3
+                    class="text-xl font-bold text-slate-900 dark:text-white group-hover:text-yellow-600 transition"
+                  >
+                    دورة عباقرة الإملاء
+                  </h3>
+                  <p
+                    class="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400"
+                  >
+                    تنمية مهارات الكتابة السليمة وتجاوز الأخطاء الإملائية
+                    الشائعة.
+                  </p>
+                </div>
+              </div>
+              <div
+                class="px-6 pb-6 pt-4 border-t border-slate-100 dark:border-slate-800/60 flex items-center justify-between"
+              >
+                <div
+                  class="flex flex-col text-xs text-slate-500 dark:text-slate-400 gap-0.5"
+                >
+                  <span>⏱️ المدة: شهرين</span>
+                  <span>📅 الجلسات: 16 جلسة</span>
+                </div>
+                <a
+                  href="./Spelling-Geniuses.html"
+                  class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-yellow-500 hover:bg-yellow-600 text-white font-semibold text-xs transition-colors shadow-sm"
+                >
+                  تفاصيل الدورة <span>←</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- دورة 3 -->
+            <div
+              class="group rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-md hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between overflow-hidden min-h-[500px]"
+            >
+              <div>
+                <div class="relative h-90 overflow-hidden">
+                  <img
+                    src="./assets/imags/أساسيات النحو والإملاء.jpg"
+                    alt="    أساسيات النحو والإملاء"
+                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
+                  <div
+                    class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"
+                  ></div>
+                  <span
+                    class="absolute bottom-3 right-3 px-3 py-1 rounded-full text-xs font-semibold bg-yellow-500 text-white backdrop-blur-md"
+                  >
+                    من 9 إلى 13 سنة
+                  </span>
+                </div>
+                <div class="p-6">
+                  <h3
+                    class="text-xl font-bold text-slate-900 dark:text-white group-hover:text-yellow-600 transition"
+                  >
+                    أساسيات النحو والإملاء
+                  </h3>
+                  <p
+                    class="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400"
+                  >
+                    تعلم أساسيات النحو والإملاء لتحسين الكتابة والتعبير باللغة
+                    العربية.
+                  </p>
+                </div>
+              </div>
+              <div
+                class="px-6 pb-6 pt-4 border-t border-slate-100 dark:border-slate-800/60 flex items-center justify-between"
+              >
+                <div
+                  class="flex flex-col text-xs text-slate-500 dark:text-slate-400 gap-0.5"
+                >
+                  <span>⏱️ المدة: 3 أشهر</span>
+                  <span>📅 الجلسات: 24 جلسة</span>
+                </div>
+                <a
+                  href="./Grammar-Spelling.html"
+                  class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-yellow-500 hover:bg-yellow-600 text-white font-semibold text-xs transition-colors shadow-sm"
+                >
+                  تفاصيل الدورة <span>←</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3️⃣ قسم قصص من سيرة العظماء -->
+        <div class="space-y-8">
+          <div
+            class="flex items-center justify-between border-r-4 border-blue-500 pr-4"
+          >
+            <div class="flex items-center gap-3">
+              <div
+                class="w-12 h-12 rounded-2xl bg-blue-100 dark:bg-blue-500/10 flex items-center justify-center text-2xl"
+              >
+                📖
+              </div>
+              <div>
+                <h2
+                  class="text-2xl md:text-3xl font-extrabold text-slate-900 dark:text-white"
+                >
+                  قصص من سيرة العظماء
+                </h2>
+                <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">
+                  قصص تربوية ملهمة تعرف الأبناء بعظماء الأمة الإسلامية
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid gap-8 md:grid-cols-3">
+            <!-- دورة 1 -->
+            <div
+              class="group rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-md hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between overflow-hidden min-h-[500px]"
+            >
+              <div>
+                <div class="relative h-90 overflow-hidden">
+                  <img
+                    src="./assets/imags/ابو بكر الصديق.jpg"
+                    alt="دورة أبطال وبطلات"
+                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
+                  <div
+                    class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"
+                  ></div>
+                  <span
+                    class="absolute bottom-3 right-3 px-3 py-1 rounded-full text-xs font-semibold bg-[#A19F50] text-white backdrop-blur-md"
+                  >
+                    من 7 إلى 12 سنة
+                  </span>
+                </div>
+                <div class="p-6">
+                  <h3
+                    class="text-xl font-bold text-slate-900 dark:text-white group-hover:text-[#A19F50] transition"
+                  >
+                    أبو بكر الصديق (رضي الله عنه)
+                  </h3>
+                  <p
+                    class="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400"
+                  >
+                    السيرة العطرة لأول الخلفاء الراشدين، أبي بكر الصديق رضي الله
+                    عنه
+                  </p>
+                </div>
+              </div>
+              <div
+                class="px-6 pb-6 pt-4 border-t border-slate-100 dark:border-slate-800/60 flex items-center justify-between"
+              >
+                <div
+                  class="flex flex-col text-xs text-slate-500 dark:text-slate-400 gap-0.5"
+                >
+                  <span>⏱️ المدة: شهرين</span>
+                  <span>📅 الجلسات: 16 جلسة</span>
+                </div>
+                <a
+                  href="./abu-bakr-course.html"
+                  class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#A19F50] hover:bg-[#A19F50] text-white font-semibold text-xs transition-colors shadow-sm"
+                >
+                  تفاصيل الدورة <span>←</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- دورة 2 -->
+            <div
+              class="group rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-md hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between overflow-hidden min-h-[500px]"
+            >
+              <div>
+                <div class="relative h-90 overflow-hidden">
+                  <img
+                    src="./assets/imags/عثمان بن عفان رضي الله عنه.jpg"
+                    alt="دورة القدوة الصغير"
+                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
+                  <div
+                    class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"
+                  ></div>
+                  <span
+                    class="absolute bottom-3 right-3 px-3 py-1 rounded-full text-xs font-semibold bg-[#A19F50] text-white backdrop-blur-md"
+                  >
+                    من 8 إلى 12 سنة
+                  </span>
+                </div>
+                <div class="p-6">
+                  <h3
+                    class="text-xl font-bold text-slate-900 dark:text-white group-hover:text-[#A19F50] transition"
+                  >
+                    عثمان بن عفان (رضي الله عنه)
+                  </h3>
+                  <p
+                    class="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400"
+                  >
+                    إبحار في سيرة ثالث الخلفاء الراشدين، عثمان بن عفان رضي الله
+                    عنه
+                  </p>
+                </div>
+              </div>
+              <div
+                class="px-6 pb-6 pt-4 border-t border-slate-100 dark:border-slate-800/60 flex items-center justify-between"
+              >
+                <div
+                  class="flex flex-col text-xs text-slate-500 dark:text-slate-400 gap-0.5"
+                >
+                  <span>⏱️ المدة: 3 أشهر</span>
+                  <span>📅 الجلسات: 24 جلسة</span>
+                </div>
+                <a
+                  href="./othman-course.html"
+                  class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#A19F50] hover:bg-[#A19F50] text-white font-semibold text-xs transition-colors shadow-sm"
+                >
+                  تفاصيل الدورة <span>←</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- دورة 3 -->
+            <div
+              class="group rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-md hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between overflow-hidden min-h-[500px]"
+            >
+              <div>
+                <div class="relative h-90 overflow-hidden">
+                  <img
+                    src="./assets/imags/علي بن ابي طالب.jpg"
+                    alt="دورة قصص العظماء"
+                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
+                  <div
+                    class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"
+                  ></div>
+                  <span
+                    class="absolute bottom-3 right-3 px-3 py-1 rounded-full text-xs font-semibold bg-[#A19F50] text-white backdrop-blur-md"
+                  >
+                    من 6 إلى 10 سنوات
+                  </span>
+                </div>
+                <div class="p-6">
+                  <h3
+                    class="text-xl font-bold text-slate-900 dark:text-white group-hover:text-[#A19F50] transition"
+                  >
+                    علي بن أبي طالب (رضي الله عنه)
+                  </h3>
+                  <p
+                    class="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400"
+                  >
+                    تعرّف على سيرة الإمام علي بن أبي طالب، وأبرز مواقفه، وصفاته،
+                    وإسهاماته
+                  </p>
+                </div>
+              </div>
+              <div
+                class="px-6 pb-6 pt-4 border-t border-slate-100 dark:border-slate-800/60 flex items-center justify-between"
+              >
+                <div
+                  class="flex flex-col text-xs text-slate-500 dark:text-slate-400 gap-0.5"
+                >
+                  <span>⏱️ المدة: شهرين</span>
+                  <span>📅 الجلسات: 16 جلسة</span>
+                </div>
+                <a
+                  href="./ali-course.html"
+                  class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#A19F50] hover:bg-[#A19F50] text-white font-semibold text-xs transition-colors shadow-sm"
+                >
+                  تفاصيل الدورة <span>←</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4️⃣ قسم في رحاب أمهات المؤمنين -->
+        <div class="space-y-8">
+          <div
+            class="flex items-center justify-between border-r-4 border-rose-500 pr-4"
+          >
+            <div class="flex items-center gap-3">
+              <div
+                class="w-12 h-12 rounded-2xl bg-rose-100 dark:bg-rose-500/10 flex items-center justify-center text-2xl"
+              >
+                📖
+              </div>
+              <div>
+                <h2
+                  class="text-2xl md:text-3xl font-extrabold text-slate-900 dark:text-white"
+                >
+                  في رحاب أمهات المؤمنين
+                </h2>
+                <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">
+                  سيرة عطرة وقيم عظيمة تُزرع في نفوس أبنائنا وبناتنا بمحبة
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid gap-8 md:grid-cols-3">
+            <!-- دورة 1 -->
+            <div
+              class="group rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-md hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between overflow-hidden min-h-[500px]"
+            >
+              <div>
+                <div class="relative h-90 overflow-hidden">
+                  <img
+                    src="./assets/imags/ميمونة.png"
+                    alt="ميمونة بنت الحارث"
+                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
+                  <div
+                    class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"
+                  ></div>
+                  <span
+                    class="absolute bottom-3 right-3 px-3 py-1 rounded-full text-xs font-semibold bg-[#C5A059] text-white backdrop-blur-md"
+                  >
+                    من 7 إلى 12 سنة
+                  </span>
+                </div>
+                <div class="p-6">
+                  <h3
+                    class="text-xl font-bold text-slate-900 dark:text-white group-hover:text-[#C5A059] transition"
+                  >
+                    ميمونة بنت الحارث ( رضي الله عنها )
+                  </h3>
+                  <p
+                    class="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400"
+                  >
+                    رحلةٌ مع سيرة أم المؤمنين ميمونة بنت الحارث رضي الله عنها،
+                    نتعرّف فيها على فضائلها، ومكانتها،
+                  </p>
+                </div>
+              </div>
+              <div
+                class="px-6 pb-6 pt-4 border-t border-slate-100 dark:border-slate-800/60 flex items-center justify-between"
+              >
+                <div
+                  class="flex flex-col text-xs text-slate-500 dark:text-slate-400 gap-0.5"
+                >
+                  <span>⏱️ المدة: 3 أشهر</span>
+                  <span>📅 الجلسات: 24 جلسة</span>
+                </div>
+                <a
+                  href="./maymunah-course.html"
+                  class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#C5A059] hover:bg-[#C5A059] text-white font-semibold text-xs transition-colors shadow-sm"
+                >
+                  تفاصيل الدورة <span>←</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- دورة 2 -->
+            <div
+              class="group rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-md hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between overflow-hidden min-h-[500px]"
+            >
+              <div>
+                <div class="relative h-90 overflow-hidden">
+                  <img
+                    src="./assets/imags/صفية.png"
+                    alt="          صفية بنت حيي "
+                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
+                  <div
+                    class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"
+                  ></div>
+                  <span
+                    class="absolute bottom-3 right-3 px-3 py-1 rounded-full text-xs font-semibold bg-[#C5A059] text-white backdrop-blur-md"
+                  >
+                    من 6 إلى 11 سنة
+                  </span>
+                </div>
+                <div class="p-6">
+                  <h3
+                    class="text-xl font-bold text-slate-900 dark:text-white group-hover:text-[#C5A059] transition"
+                  >
+                   صفية بنت حيي   ( رضي الله عنها )
+                  </h3>
+                  <p
+                    class="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400"
+                  >
+                    نتعرف على سيرة فاطمة بنت أسد رضي الله عنها، ونستضيء بما
+                    تحمله حياتها من مواقف ودروس نافعة.
+                  </p>
+                </div>
+              </div>
+              <div
+                class="px-6 pb-6 pt-4 border-t border-slate-100 dark:border-slate-800/60 flex items-center justify-between"
+              >
+                <div
+                  class="flex flex-col text-xs text-slate-500 dark:text-slate-400 gap-0.5"
+                >
+                  <span>⏱️ المدة: شهرين</span>
+                  <span>📅 الجلسات: 16 جلسة</span>
+                </div>
+                <a
+                  href="./safiyyah-bint-huyayy-course.html"
+                  class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#C5A059] hover:bg-[#C5A059] text-white font-semibold text-xs transition-colors shadow-sm"
+                >
+                  تفاصيل الدورة <span>←</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- دورة 3 -->
+            <div
+              class="group rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-md hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between overflow-hidden min-h-[500px]"
+            >
+              <div>
+                <div class="relative h-90 overflow-hidden">
+                  <img
+                    src="./assets/imags/زينب.png"
+                    alt="
+                     زينب بنت خزيمة ( رضي الله عنها ) "
+                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
+                  <div
+                    class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"
+                  ></div>
+                  <span
+                    class="absolute bottom-3 right-3 px-3 py-1 rounded-full text-xs font-semibold bg-[#C5A059] text-white backdrop-blur-md"
+                  >
+                    من 8 إلى 13 سنة
+                  </span>
+                </div>
+                <div class="p-6">
+                  <h3
+                    class="text-xl font-bold text-slate-900 dark:text-white group-hover:text-[#C5A059] transition"
+                  >
+                    زينب بنت خزيمة ( رضي الله عنها )
+                  </h3>
+                  <p
+                    class="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400"
+                  >
+                    غرس مفهوم الحياء العالي والتربية الإيمانية على نهج بيت
+                    النبوة.
+                  </p>
+                </div>
+              </div>
+              <div
+                class="px-6 pb-6 pt-4 border-t border-slate-100 dark:border-slate-800/60 flex items-center justify-between"
+              >
+                <div
+                  class="flex flex-col text-xs text-slate-500 dark:text-slate-400 gap-0.5"
+                >
+                  <span>⏱️ المدة: 3 أشهر</span>
+                  <span>📅 الجلسات: 24 جلسة</span>
+                </div>
+                <a
+                  href="./zaynab-bint-khuzaymah-course.html"
+                  class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#C5A059] hover:bg-[#C5A059] text-white font-semibold text-xs transition-colors shadow-sm"
+                >
+                  تفاصيل الدورة <span>←</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer
+      class="bg-gray-100 dark:bg-[#020B2D] text-gray-800 dark:text-white pt-20 pb-10 transition-colors duration-300"
+    >
+      <div class="max-w-7xl mx-auto px-6 lg:px-12 grid md:grid-cols-4 gap-10">
+        <div>
+          <h3 class="text-xl font-bold mb-4">من نحن</h3>
+          <p class="text-gray-600 dark:text-gray-300 leading-loose">
+            منصة تعليمية مرخّصة متخصصة في تعليم اللغة العربية والقرآن الكريم
+            بأساليب عصرية وتفاعلية تناسب جميع الأعمار.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="text-xl font-bold mb-4">روابط</h3>
+          <ul class="space-y-3 text-gray-600 dark:text-gray-300">
+            <li class="hover:text-[#c4a136] transition cursor-pointer">
+              الرئيسية
+            </li>
+            <li class="hover:text-[#c4a136] transition cursor-pointer">
+              من نحن
+            </li>
+            <li class="hover:text-[#c4a136] transition cursor-pointer">
+              الدورات
+            </li>
+            <li class="hover:text-[#c4a136] transition cursor-pointer">
+              تواصل معنا
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-xl font-bold mb-4">تواصل معنا</h3>
+          <ul class="space-y-3 text-gray-600 dark:text-gray-300">
+            <li>📞 +90 000 000 00</li>
+            <li>📧 info@example.com</li>
+            <li>📍 Istanbul, Turkey</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-xl font-bold mb-4">منصتنا</h3>
+          <p class="text-gray-600 dark:text-gray-300 leading-loose">
+            نهدف إلى بناء جيل متقن للغة العربية والقرآن الكريم، مع تجربة تعليمية
+            حديثة وممتعة.
+          </p>
+        </div>
+      </div>
+
+      <div
+        class="border-t border-gray-300 dark:border-white/10 mt-10 pt-6 text-center text-gray-500 dark:text-gray-400 text-sm"
+      >
+        © 2026 جميع الحقوق محفوظة | منصتنا التعليمية
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/scrollreveal@4.0.0/dist/scrollreveal.min.js"></script>
+
+    <script>
+      // 1. تفعيل تأثيرات التمرير (Scroll Animations) بـ ScrollReveal
+      document.addEventListener("DOMContentLoaded", function () {
+        if (typeof ScrollReveal !== "undefined") {
+          const sr = ScrollReveal({
+            origin: "bottom",
+            distance: "50px",
+            duration: 1000,
+            delay: 200,
+            reset: false, // العناصر تظهر مرة واحدة فقط عند النزول لأسفل الصفحة
+          });
+
+          // تطبيق الأنيميشن التدريجي على مكونات الصفحة
+          sr.reveal("nav", {
+            origin: "top",
+            distance: "20px",
+            duration: 800,
+            delay: 0,
+          });
+          sr.reveal("section.bg-slate-50", { distance: "30px", delay: 100 }); // قسم الهيرو العلوي
+          sr.reveal("#programs", { delay: 300 }); // عنوان المسارات التعليمية
+
+          // تأثير ظهور بطاقات المسارات الأربعة بالتناوب وبسلاسة
+          sr.reveal(".space-y-24 > section", {
+            interval: 200,
+            origin: "bottom",
+            distance: "60px",
+            duration: 1100,
+          });
+
+          // قسم نعد جيلاً يحمل العلم (Call to Action)
+          sr.reveal("section.relative.py-24", {
+            origin: "scale",
+            distance: "0px",
+            delay: 300,
+          });
+
+          // أجزاء الفوتر
+          sr.reveal("footer > div:first-child > div", {
+            interval: 150,
+            origin: "bottom",
+            distance: "30px",
+          });
+        }
+      });
+
+      // 2. كود تشغيل القائمة المتنقلة (Mobile Menu Open/Close)
+      const menuBtn = document.getElementById("menuBtn");
+      const mobileMenu = document.getElementById("mobileMenu");
+      const menuIcon = document.getElementById("menuIcon");
+
+      if (menuBtn && mobileMenu && menuIcon) {
+        menuBtn.addEventListener("click", () => {
+          if (
+            mobileMenu.style.maxHeight === "0px" ||
+            mobileMenu.style.maxHeight === ""
+          ) {
+            mobileMenu.style.maxHeight = mobileMenu.scrollHeight + "px";
+            menuIcon.classList.replace("fa-bars", "fa-xmark");
+          } else {
+            mobileMenu.style.maxHeight = "0px";
+            menuIcon.classList.replace("fa-xmark", "fa-bars");
+          }
+        });
+      }
+
+      // 3. كود تبديل الوضع الليلي والنهاري (Dark/Light Mode) لشاشات الكمبيوتر والموبايل
+      const themeToggle = document.getElementById("theme-toggle");
+      const mobileThemeToggle = document.getElementById("mobile-theme-toggle");
+      const htmlElement = document.documentElement;
+
+      function toggleTheme() {
+        if (htmlElement.classList.contains("dark")) {
+          htmlElement.classList.remove("dark");
+          localStorage.setItem("theme", "light");
+          updateThemeIcons(false);
+        } else {
+          htmlElement.classList.add("dark");
+          localStorage.setItem("theme", "dark");
+          updateThemeIcons(true);
+        }
+      }
+
+      function updateThemeIcons(isDark) {
+        const moon = document.getElementById("moon-icon");
+        const sun = document.getElementById("sun-icon");
+        const mMoon = document.getElementById("mobile-moon-icon");
+        const mSun = document.getElementById("mobile-sun-icon");
+
+        if (isDark) {
+          if (moon) moon.classList.add("hidden");
+          if (sun) sun.classList.remove("hidden");
+          if (mMoon) mMoon.classList.add("hidden");
+          if (mSun) mSun.classList.remove("hidden");
+        } else {
+          if (moon) moon.classList.remove("hidden");
+          if (sun) sun.classList.add("hidden");
+          if (mMoon) mMoon.classList.remove("hidden");
+          if (mSun) mSun.classList.add("hidden");
+        }
+      }
+
+      // فحص الثيم المحفوظ أو المفضل لدى المستخدم عند تحميل الصفحة
+      if (
+        localStorage.getItem("theme") === "dark" ||
+        (!("theme" in localStorage) &&
+          window.matchMedia("(prefers-color-scheme: dark)").matches)
+      ) {
+        htmlElement.classList.add("dark");
+        updateThemeIcons(true);
+      } else {
+        htmlElement.classList.remove("dark");
+        updateThemeIcons(false);
+      }
+
+      if (themeToggle) themeToggle.addEventListener("click", toggleTheme);
+      if (mobileThemeToggle)
+        mobileThemeToggle.addEventListener("click", toggleTheme);
+    </script>
+  </body>
+</html>
